@@ -10,8 +10,11 @@ import {
   DATASET_BUILDERS,
   HEBREW_SOURCE_IDS,
   TAMOV_SOURCE_IDS,
+  usfmSourceIds,
+  usfmTranslation,
   type RawSourceContent,
 } from './datasets.ts';
+import type { MappedTranslationId } from './lib/verse-maps.ts';
 import { STEP_BOOK_CODES } from './importers/stepbible.ts';
 import { BOOKS } from '../../src/core/bible/books.ts';
 import { USFM_BOOK_CODES } from './importers/usfm.ts';
@@ -124,6 +127,9 @@ const UPSTREAM_HOSTS: readonly string[] = [
   'https://raw.githubusercontent.com/STEPBible/STEPBible-Data/',
   // Pinned to one commit, so the URL itself names fixed content.
   'https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/',
+  'https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/',
+  'https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/',
+  'https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/',
 ];
 
 /** One line per verse of the whole canon, which is what every importer insists on. */
@@ -178,7 +184,7 @@ function verseLines(id: TranslationId): string {
  * A USFM text in one file per book, keyed by the pin each file has. Like `verseLines`, it names
  * itself in every verse and carries what `source-defects.ts` lists for it.
  */
-function usfmBooks(id: TranslationId): Record<string, string> {
+function usfmBooks(id: MappedTranslationId): Record<string, string> {
   const defects = defectsFor(id);
   return Object.fromEntries(
     BOOKS.map((book, ordinal) => {
@@ -194,7 +200,7 @@ function usfmBooks(id: TranslationId): Record<string, string> {
         const defect = defects.get(toOsisId(ref));
         lines.push(`\\v ${String(ref.verse)} ${defect?.remove ?? ''}${id} ${String(index)}.`);
       }
-      return [TAMOV_SOURCE_IDS[ordinal] ?? '', lines.join('\n')];
+      return [usfmSourceIds(id)[ordinal] ?? '', lines.join('\n')];
     }),
   );
 }
@@ -235,6 +241,9 @@ function greekVerseLines(): string {
 
 const CONTENT: Readonly<Record<string, string | Uint8Array>> = {
   ...usfmBooks('tamov'),
+  ...usfmBooks('malov'),
+  ...usfmBooks('telov'),
+  ...usfmBooks('kanov'),
   bsb: `The Holy Bible, Berean Standard Bible\nVerse\tBerean Standard Bible\n${BSB}`,
   kjv: zipSync({ 'eng-kjv2006_vpl.txt': strToU8(verseLines('kjv')) }),
   tamirv: zipSync({ 'tam2017_vpl.txt': strToU8(verseLines('tamirv')) }),
@@ -309,6 +318,9 @@ const PINS_READ: Readonly<Record<string, readonly string[]>> = {
   'data/translations/kjv.json': ['kjv'],
   'data/translations/tamov.json': TAMOV_SOURCE_IDS,
   'data/translations/tamirv.json': ['tamirv'],
+  'data/translations/malov.json': usfmSourceIds('malov'),
+  'data/translations/telov.json': usfmSourceIds('telov'),
+  'data/translations/kanov.json': usfmSourceIds('kanov'),
   // The Hebrew is the same four files the words are built from, then the Greek.
   'data/translations/orig.json': [...HEBREW_SOURCE_IDS, 'grctr'],
   'data/cross-references/openbible.json': ['openbible'],
@@ -326,6 +338,13 @@ const PINS_READ: Readonly<Record<string, readonly string[]>> = {
   ],
 };
 
+const NO_MAP = { markers: [], renumbered: [], together: [], because: '' };
+const MAPPED_PATHS: Readonly<Record<string, MappedTranslationId>> = {
+  'data/translations/malov.json': 'malov',
+  'data/translations/telov.json': 'telov',
+  'data/translations/kanov.json': 'kanov',
+};
+
 describe('DATASET_BUILDERS', () => {
   it('has one builder per dataset the app loads', () => {
     expect(DATASET_BUILDERS.map((builder) => builder.outputPath)).toEqual([
@@ -333,6 +352,9 @@ describe('DATASET_BUILDERS', () => {
       'data/translations/kjv.json',
       'data/translations/tamov.json',
       'data/translations/tamirv.json',
+      'data/translations/malov.json',
+      'data/translations/telov.json',
+      'data/translations/kanov.json',
       'data/translations/orig.json',
       'data/cross-references/openbible.json',
       'data/words/stepbible.json',
@@ -348,7 +370,13 @@ describe('DATASET_BUILDERS', () => {
 
   it.each(DATASET_BUILDERS.map((b) => [b.outputPath, b] as const))(
     'builds %s from its pinned sources',
-    async (path, builder) => {
+    async (path, registered) => {
+      // A text whose verse map names places in the real digitisation is built here without it:
+      // the fixture has none of those places, and the build refuses a map entry that matches
+      // nothing. The map itself is tested in `importers/usfm.test.ts`, and against the real
+      // files by `npm run test:built`.
+      const mapped = MAPPED_PATHS[path];
+      const builder = mapped === undefined ? registered : usfmTranslation(mapped, NO_MAP);
       const reader = recordingReader();
       const dataset = await builder.build(reader.read);
       expect(dataset.versification).toBe('kjv');

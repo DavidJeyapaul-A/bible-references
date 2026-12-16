@@ -40,6 +40,8 @@ export class Translation {
   readonly notices: readonly ImportNotice[];
 
   readonly #verses: readonly string[];
+  readonly #printedWith: ReadonlyMap<VerseIndex, VerseIndex>;
+  readonly #lost: ReadonlySet<VerseIndex>;
   #searchableVerses: readonly string[] | undefined;
 
   /** `file` must be validated against the manifest (see `parseTranslationTextFile`). */
@@ -59,6 +61,8 @@ export class Translation {
     this.provenance = file.provenance;
     this.notices = file.notices;
     this.#verses = file.verses;
+    this.#printedWith = new Map(file.printedWith ?? []);
+    this.#lost = new Set(file.lost ?? []);
   }
 
   get verseCount(): number {
@@ -70,8 +74,21 @@ export class Translation {
     return elementAt(this.#verses, index);
   }
 
+  /**
+   * The verse whose text includes this one, where the edition prints the two as one; otherwise
+   * undefined. Such a verse has no text of its own but is not omitted.
+   */
+  printedWith(index: VerseIndex): VerseIndex | undefined {
+    return this.#printedWith.get(index);
+  }
+
+  /** True for a verse the edition prints but its digitised source has no words for. */
+  isLost(index: VerseIndex): boolean {
+    return this.#lost.has(index);
+  }
+
   isOmitted(index: VerseIndex): boolean {
-    return this.verseText(index) === '';
+    return this.verseText(index) === '' && !this.#printedWith.has(index) && !this.#lost.has(index);
   }
 
   /** Finds verses containing `query` (case-insensitive, ignoring quote styles). */

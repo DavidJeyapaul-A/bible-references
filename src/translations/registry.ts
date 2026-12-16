@@ -38,10 +38,10 @@ const TRANSLATIONS: Readonly<Record<TranslationId, TranslationManifest>> = {
   },
   tamov: {
     id: 'tamov',
-    // "Sathiyavedam", the title the digitisation goes by. Readers call it the Old Version (OV) or
-    // the BSI Bible, which is what the abbreviation says.
+    // "Sathiyavedam", the title the digitisation goes by. Readers call it the Old Version or the
+    // BSI Bible; the abbreviation says BSI, as for the other Bible Society of India texts.
     name: 'சத்திய வேதாகமம்',
-    abbreviation: 'OV',
+    abbreviation: 'BSI',
     language: 'ta',
     direction: 'ltr',
     versification: 'kjv',
@@ -85,6 +85,87 @@ const TRANSLATIONS: Readonly<Record<TranslationId, TranslationManifest>> = {
       'CC BY-SA 4.0. Changed: 3 John 1:15 was joined to 1:14, as the KJV numbers it; no word ' +
       'was altered.',
     homepage: 'https://ebible.org/Scriptures/details.php?id=tamirv',
+    access: 'bundled',
+  },
+  // The three below are, like the Tamil Old Version, the Bibles the Bible Society of India
+  // publishes and each language's churches read from, in volunteer digitisations of a printed
+  // edition. Each wears "BSI", the name readers ask for it by, and is filed under its language.
+  malov: {
+    id: 'malov',
+    // "Sathyavedapusthakam", the title it is printed under.
+    name: 'സത്യവേദപുസ്തകം',
+    abbreviation: 'BSI',
+    language: 'ml',
+    direction: 'ltr',
+    versification: 'kjv',
+    // Published in 1910, so public domain everywhere; the digitisers state the same in every file.
+    license: {
+      name: 'Public domain',
+      url: 'https://archive.org/details/Sathyavedapusthakam_1910',
+      publicDomain: true,
+    },
+    attribution:
+      'Scripture text: സത്യവേദപുസ്തകം — the Malayalam Bible (Sathyavedapusthakam), 1910 ' +
+      'edition, published by the British and Foreign Bible Society and today by the Bible ' +
+      'Society of India; public domain. Digitised in modern script by volunteers of The Free ' +
+      'Bible Foundation (TFBF), ' +
+      'https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910. Changed: set in KJV ' +
+      'verse numbering where the edition numbers differently, with the passages it prints as ' +
+      'one verse kept together, and the brackets it sets around a doubtful passage repeated ' +
+      'on each of its verses; no word was altered.',
+    homepage: 'https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910',
+    access: 'bundled',
+  },
+  telov: {
+    id: 'telov',
+    // "Parishuddha Grantham", the Holy Bible.
+    name: 'పరిశుద్ధ గ్రంథము',
+    abbreviation: 'BSI',
+    language: 'te',
+    direction: 'ltr',
+    versification: 'kjv',
+    // Published in 1929, so public domain; not marked `publicDomain`, because the digitisers'
+    // MIT notice has to travel with every copy and a narrow screen must not drop it.
+    license: {
+      name: 'Public domain',
+      url: 'https://github.com/tfbf/Bible-Telugu-1929',
+    },
+    attribution:
+      'Scripture text: పరిశుద్ధ గ్రంథము — the Telugu Bible (Old Version), 1929 edition, ' +
+      'published today by the Bible Society of India; public domain. Digitised by The Free ' +
+      'Bible Foundation (TFBF), © 2019, MIT licence, ' +
+      'https://github.com/tfbf/Bible-Telugu-1929. Changed: set in KJV verse numbering where ' +
+      'the edition or the digitisation numbers differently, with the passages it prints as ' +
+      'one verse kept together, and footnote numbers whose notes the digitisation lacks taken ' +
+      'out; no word was altered. The digitisation has no text for Hebrews 13:25.',
+    homepage: 'https://github.com/tfbf/Bible-Telugu-1929',
+    access: 'bundled',
+  },
+  kanov: {
+    id: 'kanov',
+    // "Sathyavedavu", the title the Old Version is known by.
+    name: 'ಸತ್ಯವೇದವು',
+    abbreviation: 'BSI',
+    language: 'kn',
+    direction: 'ltr',
+    versification: 'kjv',
+    // Published in 1951. As with the Tamil Old Version, public domain in India is what can be
+    // said; elsewhere it is less certain, so the credit is never the one a narrow screen drops.
+    license: {
+      name: 'Public domain in India',
+      url: 'https://github.com/tfbf/Bible-Kannada-1951',
+    },
+    attribution:
+      'Scripture text: ಸತ್ಯವೇದವು — the Kannada Bible (Old Version), published by the Bible ' +
+      'Society of India and Ceylon in 1951; public domain in India. Digitised by The Free ' +
+      'Bible Foundation (TFBF), https://github.com/tfbf/Bible-Kannada-1951. Changed: verse ' +
+      'numbers and markup the digitisation has wrong read as the edition prints them, and set ' +
+      'in KJV verse numbering with the passages it prints as one verse kept together; the ' +
+      'anusvara typed as a zero read as the anusvara; stray brackets taken out; section ' +
+      'headings left out, and with them the psalm titles, which the digitisation marks as ' +
+      'headings; no word was altered. The digitisation has no text for seven verses, and some ' +
+      'words carry its typing errors.',
+    homepage: 'https://github.com/tfbf/Bible-Kannada-1951',
     access: 'bundled',
   },
   orig: {

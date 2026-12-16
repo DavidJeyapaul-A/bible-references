@@ -76,7 +76,65 @@ const OMISSIONS_ALLOWED: Readonly<Record<TranslationId, ReadonlySet<string>>> = 
   tamov: NO_OMISSIONS,
   // The Textus Receptus has every verse the KJV has, and so does the Hebrew.
   orig: NO_OMISSIONS,
+  // The 1910 Malayalam is a revision on the lines of the English Revised Version, and leaves out
+  // eight of the sixteen; the other eight it keeps, in brackets. Each was read in the source (see
+  // `verse-maps.ts`, where the splits it uses to keep its numbering in step are undone).
+  malov: new Set([
+    'Matt.17.21',
+    'Matt.18.11',
+    'Matt.23.14',
+    'Mark.9.44',
+    'Mark.9.46',
+    'Acts.15.34',
+    'Acts.28.29',
+    'Rom.16.24',
+  ]),
+  // The 1929 Telugu follows the same revision: fourteen of the sixteen are left out (John 5:4
+  // and Romans 16:24 are kept). Read in the source; see `verse-maps.ts`.
+  telov: new Set([
+    'Matt.17.21',
+    'Matt.18.11',
+    'Matt.23.14',
+    'Mark.7.16',
+    'Mark.9.44',
+    'Mark.9.46',
+    'Mark.11.26',
+    'Mark.15.28',
+    'Luke.17.36',
+    'Luke.23.17',
+    'Acts.8.37',
+    'Acts.15.34',
+    'Acts.24.7',
+    'Acts.28.29',
+  ]),
+  // The 1951 Kannada follows the same revision and leaves out fifteen of the sixteen, keeping
+  // only Acts 28:29: seven as empty verse markers, the rest by numbering on. Read in the source.
+  kanov: new Set([
+    'Matt.17.21',
+    'Matt.18.11',
+    'Matt.23.14',
+    'Mark.7.16',
+    'Mark.9.44',
+    'Mark.9.46',
+    'Mark.11.26',
+    'Mark.15.28',
+    'Luke.17.36',
+    'Luke.23.17',
+    'John.5.4',
+    'Acts.8.37',
+    'Acts.15.34',
+    'Acts.24.7',
+    'Rom.16.24',
+  ]),
 };
+
+/**
+ * The blanks a translation is allowed. An importer whose source drops such a verse outright,
+ * rather than keeping its number with nothing after it, asks this before calling it missing.
+ */
+export function omissionsAllowed(translationId: TranslationId): ReadonlySet<string> {
+  return OMISSIONS_ALLOWED[translationId];
+}
 
 export function omittedVerseNotices(
   translationId: TranslationId,

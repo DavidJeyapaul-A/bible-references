@@ -58,10 +58,19 @@ test.describe('translations', () => {
       {
         id: 'orig',
         radio: /HEB\/GRK/,
-        group: 'עברית · Ἑλληνικά',
+        group: 'Hebrew · Greek - עברית · Ἑλληνικά',
         says: /ἠγάπησεν ὁ Θεὸς τὸν κόσμον/,
       },
-      { id: 'tamirv', radio: /இண்டியன் ரிவைஸ்டு வெர்ஸன்/, group: 'தமிழ்', says: /நித்தியஜீவனை/ },
+      {
+        id: 'tamirv',
+        radio: /இண்டியன் ரிவைஸ்டு வெர்ஸன்/,
+        group: 'Tamil - தமிழ்',
+        says: /நித்தியஜீவனை/,
+      },
+      // The Bible Society of India's other Old Versions, each under its language's own heading.
+      { id: 'malov', radio: /സത്യവേദപുസ്തകം/, group: 'Malayalam - മലയാളം', says: /ഏകജാതനായ/ },
+      { id: 'telov', radio: /పరిశుద్ధ గ్రంథము/, group: 'Telugu - తెలుగు', says: /లోకమును ఎంతో/ },
+      { id: 'kanov', radio: /ಸತ್ಯವೇದವು/, group: 'Kannada - ಕನ್ನಡ', says: /ನಿತ್ಯಜೀವವನ್ನು/ },
     ] as const;
 
     for (const { id, radio, group, says } of CASES) {
@@ -94,12 +103,40 @@ test.describe('translations', () => {
   test('the Hebrew runs right to left and the Greek left to right', async ({ page }) => {
     await openPassage(page, 'Gen.1.1', '&t=orig');
     const verse = page.locator(PANEL).locator('p[dir="auto"]').first();
-    await expect(verse).toContainText('בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים');
+    // Compared after normalising: the same pointed word can store its vowel and cantillation
+    // marks in more than one order, and the source's order is not the one typed here.
+    await expect(verse).toHaveText(/\S/);
+    expect(((await verse.textContent()) ?? '').normalize('NFC')).toContain(
+      'בְּרֵאשִׁ֖ית בָּרָ֣א אֱלֹהִ֑ים'.normalize('NFC'),
+    );
     expect(await verse.evaluate((element) => getComputedStyle(element).direction)).toBe('rtl');
     await openPassage(page, 'John.1.1', '&t=orig');
     const greek = page.locator(PANEL).locator('p[dir="auto"]').first();
     await expect(greek).toContainText('Ἐν ἀρχῇ ἦν ὁ λόγος');
     expect(await greek.evaluate((element) => getComputedStyle(element).direction)).toBe('ltr');
+  });
+
+  /**
+   * A verse the edition prints inside its neighbour is not missing, and one the digitisation lost
+   * is not omitted by the translators: each says which it is, rather than a blank or the note
+   * about the earliest manuscripts.
+   */
+  test('a verse printed with its neighbour says so, and shows the words it is printed in', async ({
+    page,
+  }) => {
+    await openPassage(page, 'Exod.1.2', '&t=telov');
+    await expect(page.locator(PANEL)).toContainText(
+      /In the BSI, this verse is printed together with Exodus 1:1\. ఐగుప్తులోకి/,
+    );
+  });
+
+  test('a verse the digitisation lost says that, not that the translators left it out', async ({
+    page,
+  }) => {
+    await openPassage(page, 'Isa.53.4', '&t=kanov');
+    await expect(page.locator(PANEL)).toContainText(
+      'The BSI prints this verse, but the digitised text it comes from leaves it out.',
+    );
   });
 
   test('the credit in the footer follows the translation on screen', async ({ page }) => {

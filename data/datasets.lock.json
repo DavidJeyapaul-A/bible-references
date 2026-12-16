@@ -18,6 +18,17 @@
       "verses": 31102
     }
   },
+  "data/translations/kanov.json": {
+    "sha256": "b9f32fae60eadb78c1d60dd3418878267ddb38e680a5ed309d9417fe70db8b89",
+    "bytes": 10101525,
+    "shape": {
+      "characters": 3636186,
+      "digits": 147,
+      "empty": 625,
+      "supplied": 40,
+      "verses": 31102
+    }
+  },
   "data/translations/kjv.json": {
     "sha256": "23046fa73190698708f6f8b9aaaaa8a3de6e97245d66ac9df72e5902161d9527",
     "bytes": 4253974,
@@ -26,6 +37,17 @@
       "digits": 0,
       "empty": 0,
       "supplied": 14241,
+      "verses": 31102
+    }
+  },
+  "data/translations/malov.json": {
+    "sha256": "c71eca9ca00761faae1a4478372b5ae3330f1d33ea7697d9bb93721cfd668909",
+    "bytes": 10998959,
+    "shape": {
+      "characters": 3931545,
+      "digits": 0,
+      "empty": 12,
+      "supplied": 49,
       "verses": 31102
     }
   },
@@ -58,6 +80,17 @@
       "characters": 4463522,
       "digits": 0,
       "empty": 0,
+      "supplied": 0,
+      "verses": 31102
+    }
+  },
+  "data/translations/telov.json": {
+    "sha256": "e6ce0b85f6b5d3b2661c5e5edd504bb34f5b9d9a8c58a7806121b219c8d6d27e",
+    "bytes": 10245614,
+    "shape": {
+      "characters": 3693359,
+      "digits": 0,
+      "empty": 317,
       "supplied": 0,
       "verses": 31102
     }

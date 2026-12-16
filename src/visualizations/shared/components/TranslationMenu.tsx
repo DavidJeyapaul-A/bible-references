@@ -43,6 +43,25 @@ function endonymOf(language: string): string {
   return endonym;
 }
 
+const englishNames = new Map<string, string>([['mul', 'Hebrew · Greek']]);
+
+/**
+ * A language as the menus name it: in English, then in itself — "Tamil - தமிழ்". The English is
+ * what lets a reader find a script they do not read, and what a friend helping them over the
+ * phone can say; the endonym is what a reader of the language looks for. English itself is
+ * named once.
+ */
+export function languageLabel(language: string): string {
+  const base = language.toLowerCase().split('-')[0] ?? language;
+  let english = englishNames.get(base);
+  if (english === undefined) {
+    english = new Intl.DisplayNames(['en'], { type: 'language' }).of(base) ?? base;
+    englishNames.set(base, english);
+  }
+  const endonym = endonymOf(base);
+  return english === endonym ? endonym : `${english} - ${endonym}`;
+}
+
 /**
  * The translations grouped under their language: the interface's own language first, then any
  * language the reader's browser asks for, then the rest in the order the registry lists them.
@@ -115,7 +134,7 @@ export function TranslationMenu({
       <div className={styles.field} role="radiogroup" aria-label={t('menu.translation')}>
         {groups.map(({ language, items }) => (
           <div key={language} className={styles.group} lang={language}>
-            {groups.length > 1 && <p className={styles.groupLabel}>{endonymOf(language)}</p>}
+            {groups.length > 1 && <p className={styles.groupLabel}>{languageLabel(language)}</p>}
             {items.map((translation) => (
               <label key={translation.id} className={styles.choice}>
                 <input
@@ -126,7 +145,7 @@ export function TranslationMenu({
                   // The group heading is not part of a radio's accessible name, so each one
                   // carries its language, and the abbreviation the header button wears:
                   // "Bíblia Livre (BLIVRE), Português".
-                  aria-label={`${translation.name} (${translation.abbreviation}), ${endonymOf(language)}`}
+                  aria-label={`${translation.name} (${translation.abbreviation}), ${languageLabel(language)}`}
                   onChange={() => {
                     onChange(translation.id);
                   }}
@@ -160,7 +179,7 @@ export function TranslationMenu({
           >
             {LOCALE_LIST.map((option) => (
               <option key={option.id} value={option.id}>
-                {option.endonym}
+                {languageLabel(option.tag)}
               </option>
             ))}
           </select>

@@ -3,6 +3,7 @@ import { CANONICAL_VERSIFICATION } from '../core/bible/versification.ts';
 import { createTranslationFile, verseIndex } from '../test-utils/fixtures.ts';
 import { getTranslationManifest } from './registry.ts';
 import { normalizeForSearch, Translation } from './translation.ts';
+import { verseTextOrNote } from './verse-text.ts';
 
 const JOHN_3_16 = verseIndex('John', 3, 16);
 const MATT_17_21 = verseIndex('Matt', 17, 21);
@@ -28,6 +29,40 @@ describe('Translation', () => {
     expect(translation.verseText(JOHN_3_16)).toBe('For God so loved the world…');
     expect(translation.isOmitted(MATT_17_21)).toBe(true);
     expect(translation.isOmitted(JOHN_3_16)).toBe(false);
+  });
+
+  it('tells a verse printed with a neighbour, and one its source lost, from an omitted one', () => {
+    const verses = createTranslationFile(
+      new Map([
+        [1, ''],
+        [2, ''],
+      ]),
+    ).verses;
+    const translation = new Translation(getTranslationManifest('telov'), CANONICAL_VERSIFICATION, {
+      ...createTranslationFile(),
+      verses,
+      printedWith: [[1, 0]],
+      lost: [2],
+    });
+    expect(translation.printedWith(1)).toBe(0);
+    expect(translation.printedWith(0)).toBeUndefined();
+    expect(translation.isLost(2)).toBe(true);
+    expect(translation.isOmitted(1)).toBe(false);
+    expect(translation.isOmitted(2)).toBe(false);
+
+    const notes = {
+      omitted: (abbreviation: string) => `Omitted in the ${abbreviation}.`,
+      lost: (abbreviation: string) => `Lost from the ${abbreviation}.`,
+      printedWith: (abbreviation: string, carrier: number) =>
+        `With verse ${String(carrier)} in the ${abbreviation}.`,
+    };
+    expect(verseTextOrNote(translation, 0, notes)).toBe(translation.verseText(0));
+    expect(verseTextOrNote(translation, 1, notes)).toBe('With verse 0 in the BSI.');
+    expect(verseTextOrNote(translation, 1, notes, { withCarrier: true })).toBe(
+      `With verse 0 in the BSI. ${translation.verseText(0)}`,
+    );
+    expect(verseTextOrNote(translation, 2, notes)).toBe('Lost from the BSI.');
+    expect(verseTextOrNote(createTranslation(), MATT_17_21, notes)).toBe('Omitted in the BSB.');
   });
 
   it('rejects text with the wrong number of verses', () => {

@@ -7,15 +7,18 @@ because 4–5 MB apiece is more than a repository should carry for one translati
 by SHA-256 and the build
 refuses anything that does not match it, before turning them into the datasets in `public/data/`.
 
-| File                                                        | Source                                                                                                                                                                               | License                                                         |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------- |
-| `bsb.txt`                                                   | [Berean Standard Bible](https://berean.bible/), from <https://bereanbible.com/bsb.txt>, retrieved 2026-09-25                                                                         | Public domain ("dedicated to the public domain", per the file)  |
-| `openbible-cross-references.zip`                            | [OpenBible.info cross-references](https://www.openbible.info/labs/cross-references/), from <https://a.openbible.info/data/cross-references.zip>, snapshot 2026-09-21                 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)       |
-| `eng-kjv2006_vpl.zip` (not committed; fetched by the build) | [King James Version](https://ebible.org/Scriptures/details.php?id=eng-kjv2006), from <https://ebible.org/Scriptures/eng-kjv2006_vpl.zip>, retrieved 2026-10-17                       | Public domain (in the United Kingdom: Crown copyright)          |
-| `tam2017_vpl.zip` (not committed; fetched by the build)     | [Indian Revised Version, Tamil](https://ebible.org/Scriptures/details.php?id=tamirv), from <https://ebible.org/Scriptures/tam2017_vpl.zip>, retrieved 2026-12-15                     | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
-| `tamov-*.usfm` (not committed; fetched by the build)        | [Tamil Old Version](https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957) (BSI 1957), digitised by TFBF, one USFM file per book, pinned at commit `23abdb4`, retrieved 2026-12-16   | Public domain in India; digitisation MIT                        |
-| `grctr_vpl.zip` (not committed; fetched by the build)       | [Greek New Testament, Textus Receptus](https://ebible.org/Scriptures/details.php?id=grctr), from <https://ebible.org/Scriptures/grctr_vpl.zip>, retrieved 2026-12-16                 | Public domain                                                   |
-| `stepbible-*.txt` (not committed; fetched by the build)     | [STEPBible](https://github.com/STEPBible/STEPBible-Data) tagged Hebrew (TAHOT) and Greek (TAGNT) with the TBESH and TBESG lexicons, pinned at commit `5de0a47`, retrieved 2026-12-16 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)       |
+| File                                                        | Source                                                                                                                                                                                  | License                                                         |
+| ----------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------- |
+| `bsb.txt`                                                   | [Berean Standard Bible](https://berean.bible/), from <https://bereanbible.com/bsb.txt>, retrieved 2026-09-25                                                                            | Public domain ("dedicated to the public domain", per the file)  |
+| `openbible-cross-references.zip`                            | [OpenBible.info cross-references](https://www.openbible.info/labs/cross-references/), from <https://a.openbible.info/data/cross-references.zip>, snapshot 2026-09-21                    | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)       |
+| `eng-kjv2006_vpl.zip` (not committed; fetched by the build) | [King James Version](https://ebible.org/Scriptures/details.php?id=eng-kjv2006), from <https://ebible.org/Scriptures/eng-kjv2006_vpl.zip>, retrieved 2026-10-17                          | Public domain (in the United Kingdom: Crown copyright)          |
+| `tam2017_vpl.zip` (not committed; fetched by the build)     | [Indian Revised Version, Tamil](https://ebible.org/Scriptures/details.php?id=tamirv), from <https://ebible.org/Scriptures/tam2017_vpl.zip>, retrieved 2026-12-15                        | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+| `tamov-*.usfm` (not committed; fetched by the build)        | [Tamil Old Version](https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957) (BSI 1957), digitised by TFBF, one USFM file per book, pinned at commit `23abdb4`, retrieved 2026-12-16      | Public domain in India; digitisation MIT                        |
+| `malov-*.usfm` (not committed; fetched by the build)        | [Malayalam Bible](https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910) (Sathyavedapusthakam, 1910), modern-script branch, pinned at commit `0b5e645`, retrieved 2026-12-16 | Public domain                                                   |
+| `telov-*.usfm` (not committed; fetched by the build)        | [Telugu Bible](https://github.com/tfbf/Bible-Telugu-1929) (1929), digitised by TFBF, pinned at commit `8d9f754`, retrieved 2026-12-16                                                   | Public domain; digitisation MIT                                 |
+| `kanov-*.usfm` (not committed; fetched by the build)        | [Kannada Bible](https://github.com/tfbf/Bible-Kannada-1951) (BSI 1951), digitised by TFBF, pinned at commit `363df9a`, retrieved 2026-12-16                                             | Public domain in India                                          |
+| `grctr_vpl.zip` (not committed; fetched by the build)       | [Greek New Testament, Textus Receptus](https://ebible.org/Scriptures/details.php?id=grctr), from <https://ebible.org/Scriptures/grctr_vpl.zip>, retrieved 2026-12-16                    | Public domain                                                   |
+| `stepbible-*.txt` (not committed; fetched by the build)     | [STEPBible](https://github.com/STEPBible/STEPBible-Data) tagged Hebrew (TAHOT) and Greek (TAGNT) with the TBESH and TBESG lexicons, pinned at commit `5de0a47`, retrieved 2026-12-16    | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)       |
 
 Attribution for the scripture texts: _Berean Standard Bible (BSB), dedicated to the public
 domain._ and _King James Version (Authorized Version), the 1769 text; public domain in the United
@@ -46,6 +49,18 @@ the KJV numbering; a stray slash is taken out of Genesis 4:1 (listed in
 has it; and doubled or trailing spaces are tidied in 821 verses. No word is altered. The
 digitisation does not include the psalm titles. See the README's note on the licence: the edition is
 stated to be public domain in India, and its status elsewhere is less certain.
+
+Attribution for the Malayalam, Telugu and Kannada Bibles: the credits in
+`src/translations/registry.ts`, which every dataset carries. Each is one USFM file per book, pinned
+at one commit of the digitisers' repository. Modified, and listed one place at a time in
+`scripts/data/lib/verse-maps.ts` (with the Kannada's stray brackets in `source-defects.ts`): verse
+numbering set to the KJV's, passages printed as one verse kept together under their first verse,
+verse numbers and markup the digitisers typed wrong read as the edition prints them, section
+headings and footnotes left out; in the Telugu, footnote numbers without their notes taken out; in
+the Malayalam, a bracket around a doubtful passage repeated on each of its verses; in the Kannada,
+the anusvara typed as a zero read as the anusvara. A repair to the markup is refused unless every
+letter of the text survives it. No word is altered, and no missing word is supplied: Telugu Hebrews
+13:25 and seven Kannada verses are empty in the digitisations and are marked as such.
 
 Attribution for the Indian Revised Version: _Indian Revised Version (IRV) Tamil, © 2017, 2019
 Bridge Connectivity Solutions Pvt. Ltd. (<https://ebible.org/Scriptures/details.php?id=tamirv>),

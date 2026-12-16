@@ -2,7 +2,11 @@ import { describe, expect, it } from 'vitest';
 import { parseOsisId } from '../../../src/core/bible/verse-ref.ts';
 import { CANONICAL_VERSIFICATION } from '../../../src/core/bible/versification.ts';
 import { TRANSLATION_IDS } from '../../../src/core/datasets/ids.ts';
-import { CRITICAL_TEXT_OMISSIONS, omittedVerseNotices } from './omitted-verses.ts';
+import {
+  CRITICAL_TEXT_OMISSIONS,
+  omissionsAllowed,
+  omittedVerseNotices,
+} from './omitted-verses.ts';
 
 describe('omittedVerseNotices', () => {
   it('says nothing about a translation with no blank verses', () => {
@@ -85,6 +89,19 @@ describe('omittedVerseNotices', () => {
   describe('the allowance each translation gets', () => {
     const PRINTS_ALL_SIXTEEN = ['kjv', 'tamirv', 'tamov', 'orig'] as const;
     const LEAVES_THEM_OUT = ['bsb'] as const;
+    // Revisions on the lines of the English Revised Version, each leaving out its own share.
+    const LEAVES_SOME_OUT = ['malov', 'telov', 'kanov'] as const;
+
+    it.each(LEAVES_SOME_OUT)(
+      'allows %s only the ones it leaves out, all of them among the sixteen',
+      (id) => {
+        const allowed = omissionsAllowed(id);
+        expect(allowed.size).toBeGreaterThan(0);
+        expect([...allowed].filter((osisId) => !CRITICAL_TEXT_OMISSIONS.has(osisId))).toEqual([]);
+        expect(omittedVerseNotices(id, ['Matt.17.21'])).toHaveLength(1);
+        expect(() => omittedVerseNotices(id, ['Mark.16.9'])).toThrow(/Mark\.16\.9/);
+      },
+    );
 
     it.each(PRINTS_ALL_SIXTEEN)(
       'refuses a critical-text blank in %s, which prints all sixteen',
@@ -108,10 +125,14 @@ describe('omittedVerseNotices', () => {
      * classified the edition read it — that part is still a reviewer's job.
      */
     it('asks it of every translation the app ships', () => {
-      const asked: readonly string[] = [...PRINTS_ALL_SIXTEEN, ...LEAVES_THEM_OUT];
+      const asked: readonly string[] = [
+        ...PRINTS_ALL_SIXTEEN,
+        ...LEAVES_THEM_OUT,
+        ...LEAVES_SOME_OUT,
+      ];
       expect(
         TRANSLATION_IDS.filter((id) => !asked.includes(id)),
-        'add it to PRINTS_ALL_SIXTEEN or LEAVES_THEM_OUT, whichever its edition does',
+        'add it to PRINTS_ALL_SIXTEEN, LEAVES_THEM_OUT or LEAVES_SOME_OUT, whichever its edition does',
       ).toEqual([]);
     });
   });

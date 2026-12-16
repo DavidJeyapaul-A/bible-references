@@ -24,6 +24,7 @@ import { importStepBibleWords, type TaggedLanguage } from './importers/stepbible
 import { expectMember } from './lib/sources.ts';
 import { extractZipTextEntry } from './lib/files.ts';
 import type { RawSource } from './lib/sources.ts';
+import { VERSE_MAPS, type MappedTranslationId, type VerseMap } from './lib/verse-maps.ts';
 
 export interface RawSourceContent {
   readonly source: RawSource;
@@ -74,12 +75,42 @@ function ebibleTranslation(id: TranslationId): DatasetBuilder {
 }
 
 /**
- * The Tamil Old Version's sixty-six USFM files, one pin each, in canonical order — the order the
- * importer is handed them in, so a file pinned under the wrong book still fails on its `\id`.
+ * A Bible's sixty-six USFM files, one pin each, in canonical order — the order the importer is
+ * handed them in, so a file pinned under the wrong book still fails on its `\id`.
  */
-export const TAMOV_SOURCE_IDS: readonly string[] = BOOKS.map(
-  (book) => `tamov-${USFM_BOOK_CODES[book.id].toLowerCase()}`,
-);
+export function usfmSourceIds(id: MappedTranslationId): readonly string[] {
+  return BOOKS.map((book) => `${id}-${USFM_BOOK_CODES[book.id].toLowerCase()}`);
+}
+
+export const TAMOV_SOURCE_IDS: readonly string[] = usfmSourceIds('tamov');
+
+/**
+ * A Bible digitised as one USFM file per book, each pinned at the same commit. `verseMap` is
+ * there for tests that check this wiring against a fixture; the build always uses the real one.
+ */
+export function usfmTranslation(
+  id: MappedTranslationId,
+  verseMap: VerseMap = VERSE_MAPS[id],
+): DatasetBuilder {
+  return {
+    outputPath: translationDatasetPath(id),
+    build: async (readSource) => {
+      const files = await Promise.all(usfmSourceIds(id).map((sourceId) => readSource(sourceId)));
+      const first = files[0];
+      if (!first) {
+        throw new Error(`No sources are configured for ${id}.`);
+      }
+      return importUsfmBooks(
+        files.map(({ content }) => content.toString('utf8')),
+        id,
+        // The first file stands for the set in the provenance, as for the STEPBible words; the
+        // other sixty-five are pinned beside it in data/sources.json, all at the same commit.
+        { ...provenanceOf(first.source), snapshotDate: null },
+        verseMap,
+      );
+    },
+  };
+}
 
 /** STEPBible's Hebrew Old Testament, in canonical order. */
 export const HEBREW_SOURCE_IDS: readonly string[] = [
@@ -102,24 +133,11 @@ const TRANSLATION_BUILDERS: Readonly<Record<TranslationId, DatasetBuilder>> = {
     },
   },
   kjv: ebibleTranslation('kjv'),
-  tamov: {
-    outputPath: translationDatasetPath('tamov'),
-    build: async (readSource) => {
-      const files = await Promise.all(TAMOV_SOURCE_IDS.map((id) => readSource(id)));
-      const first = files[0];
-      if (!first) {
-        throw new Error('No Tamil Old Version sources are configured.');
-      }
-      return importUsfmBooks(
-        files.map(({ content }) => content.toString('utf8')),
-        'tamov',
-        // The first file stands for the set in the provenance, as for the STEPBible words; the
-        // other sixty-five are pinned beside it in data/sources.json, all at the same commit.
-        { ...provenanceOf(first.source), snapshotDate: null },
-      );
-    },
-  },
+  tamov: usfmTranslation('tamov'),
   tamirv: ebibleTranslation('tamirv'),
+  malov: usfmTranslation('malov'),
+  telov: usfmTranslation('telov'),
+  kanov: usfmTranslation('kanov'),
   orig: {
     outputPath: translationDatasetPath('orig'),
     build: async (readSource) => {

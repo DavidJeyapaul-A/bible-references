@@ -65,6 +65,19 @@ export interface TranslationTextFile extends DatasetFileBase<'translation-text'>
   readonly attribution?: string;
   /** Verse texts in canonical order. An empty string marks a verse the translation omits. */
   readonly verses: readonly string[];
+  /**
+   * Verses the edition prints inside a neighbour rather than on their own, as pairs of
+   * `[verse, the verse whose text includes it]`. Their own slot in `verses` is empty, but they
+   * are not omitted: an edition that prints verses 3 and 4 as one sentence has both.
+   *
+   * Optional for the same reason as the licence: a file cached by an earlier release has none.
+   */
+  readonly printedWith?: readonly (readonly [number, number])[];
+  /**
+   * Verses the edition prints but the digitised source has no words for — a typist's omission,
+   * not the translation's. Empty in `verses`, and said so rather than called omitted.
+   */
+  readonly lost?: readonly number[];
 }
 
 /**
@@ -197,14 +210,53 @@ export function parseTranslationTextFile(
   const { record, base } = parseFileBase(json, 'translation-text', expected.versification);
   const license = record['license'];
   const attribution = record['attribution'];
+  const printedWith = record['printedWith'];
+  const lost = record['lost'];
+  const verses = expectStringArray(record['verses'], 'verses');
   return {
     ...base,
     translationId: expectOneOf(record['translationId'], [expected.id], 'translationId'),
     // Absent only in a file cached before these fields existed; present, it is still validated.
     ...(license === undefined ? {} : { license: expectLicense(license) }),
     ...(attribution === undefined ? {} : { attribution: expectString(attribution, 'attribution') }),
-    verses: expectStringArray(record['verses'], 'verses'),
+    verses,
+    ...(printedWith === undefined ? {} : { printedWith: expectPrintedWith(printedWith, verses) }),
+    ...(lost === undefined ? {} : { lost: expectLost(lost, verses) }),
   };
+}
+
+function expectLost(value: unknown, verses: readonly string[]): readonly number[] {
+  const indexes = expectIntegerArray(value, 'lost');
+  for (const index of indexes) {
+    if (verses[index] !== '') {
+      throw new ValidationError('lost', `verse ${String(index)} has text`);
+    }
+  }
+  return indexes;
+}
+
+/**
+ * Each pair has to name a verse with no text of its own and one that has text, or the app would
+ * point a reader from one empty verse to another.
+ */
+function expectPrintedWith(
+  value: unknown,
+  verses: readonly string[],
+): readonly (readonly [number, number])[] {
+  return expectArrayOf(value, 'printedWith', (pair, path): readonly [number, number] => {
+    const numbers = expectIntegerArray(pair, path);
+    const [verse, carrier] = numbers;
+    if (numbers.length !== 2 || verse === undefined || carrier === undefined) {
+      throw new ValidationError(path, 'expected a pair of verse indexes');
+    }
+    if (verses[verse] !== '' || (verses[carrier] ?? '') === '') {
+      throw new ValidationError(
+        path,
+        `verse ${String(verse)} must be empty and verse ${String(carrier)} must have text`,
+      );
+    }
+    return [verse, carrier];
+  });
 }
 
 export function parseCrossReferencesFile(

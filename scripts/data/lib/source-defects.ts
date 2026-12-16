@@ -42,6 +42,13 @@ export interface SourceDefect {
   readonly because: string;
 }
 
+/**
+ * A lone square bracket typed into the middle of a Kannada word (`ಆಕಾಶ]ದಿಂದ`), opening or closing
+ * nothing. The edition does use brackets, in pairs, for words the translators supplied; each of
+ * these is the only bracket in its verse.
+ */
+const STRAY_BRACKET = 'A bracket with no partner, typed inside a word; the only one in the verse.';
+
 export const SOURCE_DEFECTS: readonly SourceDefect[] = [
   {
     translationId: 'tamov',
@@ -51,6 +58,30 @@ export const SOURCE_DEFECTS: readonly SourceDefect[] = [
       'A slash typed before the first word, "/ஆதாம்" — the only "/" anywhere in the ' +
       'digitisation, and not in the 1957 printing it was typed from.',
   },
+  { translationId: 'kanov', verse: 'Gen.26.15', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Gen.44.1', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Exod.4.19', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Exod.10.28', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Exod.16.4', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Josh.19.9', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '1Sam.18.8', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '1Sam.23.15', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '2Sam.8.1', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '1Kgs.9.2', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '1Kgs.12.15', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '2Kgs.9.12', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '2Kgs.10.30', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '2Kgs.15.29', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '2Kgs.23.26', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '1Chr.24.31', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: '1Chr.25.5', remove: '[', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Ezra.6.6', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Neh.8.18', remove: '[', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Isa.3.18', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Isa.5.15', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Amos.7.11', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Zeph.2.9', remove: ']', because: STRAY_BRACKET },
+  { translationId: 'kanov', verse: 'Rev.19.3', remove: ']', because: STRAY_BRACKET },
 ];
 
 /** The defects recorded against one translation, by the verse each belongs to. */

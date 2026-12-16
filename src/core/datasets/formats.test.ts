@@ -12,6 +12,39 @@ describe('dataset file parsing', () => {
     );
   });
 
+  it('reads the verses an edition prints with a neighbour, and the ones its source lost', () => {
+    const verses = createTranslationFile(
+      new Map([
+        [1, ''],
+        [2, ''],
+      ]),
+    ).verses;
+    const file = { ...createTranslationFile(), verses, printedWith: [[1, 0]], lost: [2] };
+    expect(
+      parseTranslationTextFile(roundTrip(file), { id: 'bsb', versification: 'kjv' }),
+    ).toMatchObject({ printedWith: [[1, 0]], lost: [2] });
+  });
+
+  it('refuses a pairing that points at an empty verse, or from one with text', () => {
+    const verses = createTranslationFile(new Map([[1, '']])).verses;
+    const parse = (printedWith: unknown) =>
+      parseTranslationTextFile(roundTrip({ ...createTranslationFile(), verses, printedWith }), {
+        id: 'bsb',
+        versification: 'kjv',
+      });
+    expect(() => parse([[0, 1]])).toThrow(/must be empty/);
+    expect(() => parse([[1]])).toThrow(/expected a pair of verse indexes/);
+  });
+
+  it('refuses a lost verse that has text', () => {
+    expect(() =>
+      parseTranslationTextFile(roundTrip({ ...createTranslationFile(), lost: [0] }), {
+        id: 'bsb',
+        versification: 'kjv',
+      }),
+    ).toThrow(/lost: verse 0 has text/);
+  });
+
   it('rejects files from another schema version', () => {
     const file = { ...createTranslationFile(), schemaVersion: 2 };
     expect(() =>

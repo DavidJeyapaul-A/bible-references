@@ -11,6 +11,11 @@ export const TRANSLATION_IDS = [
   // The Old Version first: it is the Tamil Bible most readers know, so a Tamil reader starts there.
   'tamov',
   'tamirv',
+  // The Bible Society of India's Malayalam, Telugu and Kannada Bibles, the ones each language's
+  // churches read from.
+  'malov',
+  'telov',
+  'kanov',
   // The Hebrew Old Testament and the Greek New Testament, as one text.
   'orig',
 ] as const;

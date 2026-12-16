@@ -15,6 +15,8 @@ import { GENRE_COLORS } from '../shared/palette.ts';
 import { useElementSize } from '../shared/use-element-size.ts';
 import type { VizData } from '../shared/viz-data.ts';
 import { buildVerseShareRequest } from '../shared/verse-share.ts';
+import { verseNotes } from '../shared/verse-notes.ts';
+import { verseTextOrNote } from '../../translations/verse-text.ts';
 import { openVerseShare } from '../shared/components/VerseShareDialog.tsx';
 import { FrameScheduler, MAX_PIXEL_RATIO } from '../shared/frames.ts';
 import { computeSpineLayout } from './spine-layout.ts';
@@ -81,6 +83,7 @@ export function ThreadsStage({
   const localization = useLocalization();
   const { t, n, books, genreName } = localization;
   const { versification, translation, crossReferences, verseGenres } = data;
+  const notes = verseNotes(localization, versification);
   const readingRef = useRef<HTMLDivElement>(null);
   const canvasHostRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
@@ -350,7 +353,7 @@ export function ThreadsStage({
                     {offset + 1}
                   </button>
                   <span className={text ? styles.text : `${styles.text} ${styles.omitted}`}>
-                    {text || t('threads.omitted')(translation.manifest.abbreviation)}
+                    {verseTextOrNote(translation, verse, notes)}
                   </span>
                   <span className={styles.endSlot}>
                     <span className={styles.count} title={t('arcs.connections')(n(count), count)}>

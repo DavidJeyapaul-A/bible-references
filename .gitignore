@@ -20,6 +20,9 @@ data/raw/tam2017_vpl.zip
 data/raw/grctr_vpl.zip
 # The Tamil Old Version, one USFM file per book, pinned at one commit of the digitisers' repository.
 data/raw/tamov-*.usfm
+data/raw/malov-*.usfm
+data/raw/telov-*.usfm
+data/raw/kanov-*.usfm
 # And these: 96 MB of tagged Hebrew and Greek, which STEPBible asks to be fetched from them
 # rather than passed on second-hand. The build downloads them against their pins too.
 data/raw/stepbible-*.txt

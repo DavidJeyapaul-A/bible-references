@@ -35,6 +35,7 @@ import {
 } from '../../../translations/external-translations.ts';
 import type { Translation } from '../../../translations/translation.ts';
 import { verseTextOrNote } from '../../../translations/verse-text.ts';
+import { verseNotes } from '../verse-notes.ts';
 import {
   collectConnections,
   groupByBook,
@@ -164,7 +165,9 @@ function ConnectionText({
   if (start === end) {
     return (
       <span className={styles.snippet} lang={lang} dir={dir}>
-        {verseTextOrNote(translation, start)}
+        {verseTextOrNote(translation, start, verseNotes({ t, books }, versification), {
+          withCarrier: true,
+        })}
       </span>
     );
   }
@@ -185,7 +188,7 @@ function ConnectionText({
         return (
           <Fragment key={verse}>
             <sup className={styles.verseMark}>{mark}</sup>
-            {verseTextOrNote(translation, verse)}{' '}
+            {verseTextOrNote(translation, verse, verseNotes({ t, books }, versification))}{' '}
           </Fragment>
         );
       })}
@@ -376,7 +379,14 @@ export function PassagePanel({
                 lang={translation.manifest.language}
                 dir={translation.manifest.direction}
               >
-                {verseTextOrNote(translation, passage.verse)}
+                {verseTextOrNote(
+                  translation,
+                  passage.verse,
+                  verseNotes(localization, versification),
+                  {
+                    withCarrier: true,
+                  },
+                )}
               </p>
               {/* A verse this translation leaves out has nothing to put on a card. */}
               {translation.verseText(passage.verse) !== '' && (
@@ -462,7 +472,7 @@ function ChapterVerses({
   readonly connections: readonly Connection[];
   readonly onSelect: (passage: Passage) => void;
 }) {
-  const { t, n } = useLocalization();
+  const { t, n, books } = useLocalization();
   const counts = new Map<VerseIndex, number>();
   for (const connection of connections) {
     counts.set(connection.here, (counts.get(connection.here) ?? 0) + 1);
@@ -487,7 +497,13 @@ function ChapterVerses({
           }}
         >
           <span className={styles.verseNumber}>{offset + 1}</span>
-          <span className={styles.snippet}>{verseTextOrNote(translation, verse)}</span>
+          <span className={styles.snippet}>
+            {verseTextOrNote(
+              translation,
+              verse,
+              verseNotes({ t, books }, translation.versification),
+            )}
+          </span>
           <span className={styles.count}>{n(counts.get(verse) ?? 0)}</span>
         </button>
       ))}

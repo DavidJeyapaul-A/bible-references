@@ -144,6 +144,15 @@ place the _Luther_ numbering and the KJV's part company. It is not a general map
 marks 228 places, and only 57 of them are among the German's. Different traditions diverge in
 different verses, and a text that carries no markers at all has not thereby been checked.
 
+A text that arrives as one USFM file per book goes through `scripts/data/importers/usfm.ts`, and
+everything about it that differs from the KJV's numbering — or that its digitisers typed wrong —
+is an entry in `scripts/data/lib/verse-maps.ts`, one place at a time, each read against the KJV
+first. The build refuses an entry that matches nothing and a markup repair that changes a letter
+of the text. For the Malayalam, Telugu and Kannada the tools used to find those places (a
+comparison of verse lengths against the Tamil, Telugu and Malayalam, looking for runs of verses
+that fit better one place over) were scratch work and are not in the repository; what they found
+is, with the reason beside each entry.
+
 ### Layout
 
 A new language should come with its layout checked, not only its words: translated text is often
@@ -155,7 +164,7 @@ measured on, and that no panel scrolls sideways in any language the app offers.
 
 The datasets are built from CC BY sources (OpenBible.info and STEP Bible / Tyndale House under
 CC BY 4.0, the Tamil Indian Revised Version under CC BY-SA 4.0), public-domain texts, and the
-Tamil Old Version, stated to be public domain in India (see the README's note on it). Every dataset carries its own
+Tamil Old Version and Kannada Bible, stated to be public domain in India (see the README's notes). Every dataset carries its own
 licence and attribution fields, because each is served on its own and kept on readers' devices by
 the offline cache; the app shows them in the footer, in the translation picker and beside the
 words. A credit under a licence names that licence, with a link to it, wherever the text is

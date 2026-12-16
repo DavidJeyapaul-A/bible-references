@@ -693,6 +693,1986 @@
       "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
     },
     {
+      "id": "malov-gen",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for GEN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/01_Gen.usfm",
+      "fileName": "malov-01_Gen.usfm",
+      "sha256": "8aa66afc5670ff71d5e1c0640be6b56e3f5844a5397c1758c87d4e180b8b48a4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-exo",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for EXO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/02_Exo.usfm",
+      "fileName": "malov-02_Exo.usfm",
+      "sha256": "b094f67b42cf0f61b6898a527a3bfba864509a9938f161875d17301ede202ed1",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-lev",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for LEV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/03_Lev.usfm",
+      "fileName": "malov-03_Lev.usfm",
+      "sha256": "2c941b5f931ae10b795b04e946d60b2affc0e3380f534021a1997c7e1afc3c2f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-num",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for NUM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/04_Num.usfm",
+      "fileName": "malov-04_Num.usfm",
+      "sha256": "fa1a3aef3bc0d0f1f6428c43893ff464c0c2312ecd4d24fed6e019cffb5b5416",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-deu",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for DEU",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/05_Deu.usfm",
+      "fileName": "malov-05_Deu.usfm",
+      "sha256": "9d19e831ab34c0388520f03ebf2a82de5abd2e373c07de1108389cbec7484211",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jos",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/06_Jos.usfm",
+      "fileName": "malov-06_Jos.usfm",
+      "sha256": "4defe774ecd660701aa100cb815a7cc86aa8329819aa154595d17712eff41c90",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jdg",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JDG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/07_Jdg.usfm",
+      "fileName": "malov-07_Jdg.usfm",
+      "sha256": "6575dfa02f95de03c3b4a7e869ff89c8184ff49b4c84bd72d7c42ec350a569f8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-rut",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for RUT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/08_Rut.usfm",
+      "fileName": "malov-08_Rut.usfm",
+      "sha256": "e97188836a19807c73a94014d83e7dfdf9eccace846b663974f83270eeac60b6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1sa",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/09_1Sa.usfm",
+      "fileName": "malov-09_1Sa.usfm",
+      "sha256": "86934ded6592ef1833ceae880a1da8731cf52a534270bb5a6a8d9a1dcdf6e0ad",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2sa",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/10_2Sa.usfm",
+      "fileName": "malov-10_2Sa.usfm",
+      "sha256": "e250218d0b98c19a86ad8c5b78538baaa7ba48ff2b672937b7d8412bd06bb35e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1ki",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/11_1Ki.usfm",
+      "fileName": "malov-11_1Ki.usfm",
+      "sha256": "f3e24e04eca732b2caa64618c38bc36290f8c4a57bce4008c3d98a9940ed1c28",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2ki",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/12_2Ki.usfm",
+      "fileName": "malov-12_2Ki.usfm",
+      "sha256": "4441ade58c4f189c21aab15ccc50c7e59f4df2b6029ce4a772f9f4d8772213da",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1ch",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/13_1Ch.usfm",
+      "fileName": "malov-13_1Ch.usfm",
+      "sha256": "68f36c8ff0518f4f18074e0d2148f366ed75de36f3a6815aabf5e98853f341fa",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2ch",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/14_2Ch.usfm",
+      "fileName": "malov-14_2Ch.usfm",
+      "sha256": "f14dc3c59678318b50a3faa6e3fad23dbc15d9ccc71795a117068de3a2deb661",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-ezr",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for EZR",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/15_Ezr.usfm",
+      "fileName": "malov-15_Ezr.usfm",
+      "sha256": "d9523e78030935e4a7fee7820b23ea4288ffa555a7d840ad3a58b2bb9742bea3",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-neh",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for NEH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/16_Neh.usfm",
+      "fileName": "malov-16_Neh.usfm",
+      "sha256": "20ce51751243095c44285fa0bb3f9b663666a2ebb6493e38601652b8a1060552",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-est",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for EST",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/17_Est.usfm",
+      "fileName": "malov-17_Est.usfm",
+      "sha256": "b0d2303a4bd43ee291d4452d2030af14e8f09fe51bc69127f00467561b478bc2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-job",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JOB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/18_Job.usfm",
+      "fileName": "malov-18_Job.usfm",
+      "sha256": "962b81ffdf239f2728fb17dd413b285cb7ee51527c418292bc9ff77d3248d3ba",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-psa",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for PSA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/19_Psa.usfm",
+      "fileName": "malov-19_Psa.usfm",
+      "sha256": "7432e100998096693ced5900ed82a895d670e9f17aad3b37d57168839462cefb",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-pro",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for PRO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/20_Pro.usfm",
+      "fileName": "malov-20_Pro.usfm",
+      "sha256": "d02a52be6096fdb8cc06a16397d870bf0ec59f12d71ecc55a7063b2f84676eb3",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-ecc",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for ECC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/21_Ecc.usfm",
+      "fileName": "malov-21_Ecc.usfm",
+      "sha256": "894ac41ef14cf38e8b97ff539b275f1de448479000f02dea2e702591338b253b",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-sng",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for SNG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/22_Sng.usfm",
+      "fileName": "malov-22_Sng.usfm",
+      "sha256": "1898d69c92bec9f461a7b6a9955aa0a7c81fcdbdb4c7901b16a56039ade6fec0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-isa",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for ISA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/23_Isa.usfm",
+      "fileName": "malov-23_Isa.usfm",
+      "sha256": "054b70d37b61a0be3652babbf261eba66630924cc7a89026029c1d9515b408ed",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jer",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JER",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/24_Jer.usfm",
+      "fileName": "malov-24_Jer.usfm",
+      "sha256": "4e508d7894efbd2aa03199c3a7f6cc2988f5e70e846acef0cdc924f7de2f0516",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-lam",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for LAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/25_Lam.usfm",
+      "fileName": "malov-25_Lam.usfm",
+      "sha256": "32b3ee5e2c4774741e3eae3a9c2f5c0daa0f6c32cc4ee222b2f4a30da705b0d4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-ezk",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for EZK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/26_Ezk.usfm",
+      "fileName": "malov-26_Ezk.usfm",
+      "sha256": "cbe26601b2cb1d053bcb868fbd346e7fc154c9e833f631b88c4d79667fb3c3c2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-dan",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for DAN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/27_Dan.usfm",
+      "fileName": "malov-27_Dan.usfm",
+      "sha256": "e74e4f60b6091d863aa80ac962b8c5d569ba9a68e429021ccf93a8b019f3c7d7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-hos",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for HOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/28_Hos.usfm",
+      "fileName": "malov-28_Hos.usfm",
+      "sha256": "a785309852405c0b56ced822b196cd091c233310acd894ae5b0935bf05bae14a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jol",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JOL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/29_Jol.usfm",
+      "fileName": "malov-29_Jol.usfm",
+      "sha256": "3d937420023313736d49b75f33b5e8ee2292cf0b48109edb41ad9b4a9c1ca71d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-amo",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for AMO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/30_Amo.usfm",
+      "fileName": "malov-30_Amo.usfm",
+      "sha256": "17ec048570f0377da24dc2d7eba6d3fc104ca45b1dbf757d6ffc6334e72887f0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-oba",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for OBA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/31_Oba.usfm",
+      "fileName": "malov-31_Oba.usfm",
+      "sha256": "050c280f9b708274b0fae39e1d4ccddd2ba7809dbcc80e491cca10630b9c8b89",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jon",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JON",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/32_Jon.usfm",
+      "fileName": "malov-32_Jon.usfm",
+      "sha256": "00c9579067e29d21aa4c76c29836f2a74c014d409be51697b693b08a1607aaec",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-mic",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for MIC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/33_Mic.usfm",
+      "fileName": "malov-33_Mic.usfm",
+      "sha256": "5e641b7a665d9cf258a7f69232f42b9d52a885ee7fd80f30f3f696858beeeb3f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-nam",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for NAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/34_Nam.usfm",
+      "fileName": "malov-34_Nam.usfm",
+      "sha256": "180491076fa4cdf35d9b818cb3f3ead996d531db8a92f0866480634f2d1c2a77",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-hab",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for HAB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/35_Hab.usfm",
+      "fileName": "malov-35_Hab.usfm",
+      "sha256": "749776ce6756d71fe19edbbe19e2bd729f5f974cf8db288a91bf5825552813bf",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-zep",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for ZEP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/36_Zep.usfm",
+      "fileName": "malov-36_Zep.usfm",
+      "sha256": "8a3c03c79399503a21392a5f1f7758151a8ff74b4976a231fd3b544c2e11838f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-hag",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for HAG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/37_Hag.usfm",
+      "fileName": "malov-37_Hag.usfm",
+      "sha256": "dd28824fb5c2365324d0b906498a6a0cf98932a0fea7f57a5665a1a8495b5ee5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-zec",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for ZEC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/38_Zec.usfm",
+      "fileName": "malov-38_Zec.usfm",
+      "sha256": "c56950052ef0173cf262d91806cc41eb640df07cd3a2b6d7ba3153b8809073f4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-mal",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for MAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/39_Mal.usfm",
+      "fileName": "malov-39_Mal.usfm",
+      "sha256": "3089c66277d94f6086fef59fd30089e9689abc4f57a358a2f5ec7d3eea22bffc",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-mat",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for MAT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/41_Mat.usfm",
+      "fileName": "malov-41_Mat.usfm",
+      "sha256": "894699b076b3411d8ecb1e637f8ea3737ea14b80ff08ec38d55f98af7f538312",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-mrk",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for MRK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/42_Mrk.usfm",
+      "fileName": "malov-42_Mrk.usfm",
+      "sha256": "fb3d8f99f766cc2e575149adb79f3bfbc77412e98ec75590194eb01ca56a2eaa",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-luk",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for LUK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/43_Luk.usfm",
+      "fileName": "malov-43_Luk.usfm",
+      "sha256": "85d23421780cfcad9f9eff895d298786983699ac6fbaa81f24622305249f3533",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jhn",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JHN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/44_Jhn.usfm",
+      "fileName": "malov-44_Jhn.usfm",
+      "sha256": "6cdf1371f1539b53f4f09879faef77fb7547a62c3473bbb309f7a8a671f58348",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-act",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for ACT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/45_Act.usfm",
+      "fileName": "malov-45_Act.usfm",
+      "sha256": "2673fdc3900bf1f9165f7c31ac761f4acc8a3a769aa7695a09b040efb221354f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-rom",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for ROM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/46_Rom.usfm",
+      "fileName": "malov-46_Rom.usfm",
+      "sha256": "f92f0ab7ed88b7b587d602daadca1844907ca1bce85cfdf187fb2b52054ed786",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1co",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/47_1Co.usfm",
+      "fileName": "malov-47_1Co.usfm",
+      "sha256": "9cdc47be8182bc782adcc0c428009a439d1372af96189f952b244b20a4fd0080",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2co",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/48_2Co.usfm",
+      "fileName": "malov-48_2Co.usfm",
+      "sha256": "34311279d764ff811b700a0710b9227677fd06b6253176a83506893001373fbe",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-gal",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for GAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/49_Gal.usfm",
+      "fileName": "malov-49_Gal.usfm",
+      "sha256": "6e5078c14278644ebea421463c5924c751de1fc1a268566e14a36f8c8da68f52",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-eph",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for EPH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/50_Eph.usfm",
+      "fileName": "malov-50_Eph.usfm",
+      "sha256": "c071ce36a5f09ef7e760271d1c5638cc5ac3280342684054d3a209e3c9f8d8a8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-php",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for PHP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/51_Php.usfm",
+      "fileName": "malov-51_Php.usfm",
+      "sha256": "efb7601b813b5d0ed2e169203ebb201aff49424da723b6faf6026d3f4fc26712",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-col",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for COL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/52_Col.usfm",
+      "fileName": "malov-52_Col.usfm",
+      "sha256": "15cc0c0a3ac6ccf890979df9d4837f6cd91d59cf47c9be2db7d7065b1c825e7f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1th",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/53_1Th.usfm",
+      "fileName": "malov-53_1Th.usfm",
+      "sha256": "b87e62f5689edb242093cd6256dcdda10893f6f85560e543345ba3b968445cb6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2th",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/54_2Th.usfm",
+      "fileName": "malov-54_2Th.usfm",
+      "sha256": "b5c7448065f23e9e193a6514520b393eb414de8bfa6ace9d0b37fb78bcc5ece9",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1ti",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/55_1Ti.usfm",
+      "fileName": "malov-55_1Ti.usfm",
+      "sha256": "87baff824cee63efb783b4eeca8434841119394e6807a47146e2a5fb3a474340",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2ti",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/56_2Ti.usfm",
+      "fileName": "malov-56_2Ti.usfm",
+      "sha256": "a80700471462ab72e4171af6a71d4e6e4632d229dad9206eec35ace7cf9318b2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-tit",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for TIT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/57_Tit.usfm",
+      "fileName": "malov-57_Tit.usfm",
+      "sha256": "92ca584580faec6c0c0acd60e59c78a52ee50e7cebbc9cc9d24877a58849c082",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-phm",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for PHM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/58_Phm.usfm",
+      "fileName": "malov-58_Phm.usfm",
+      "sha256": "da74d0eb059e720ac1bdffb72a3ad6560e10a634c761f79d117f28c81456fcf9",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-heb",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for HEB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/59_Heb.usfm",
+      "fileName": "malov-59_Heb.usfm",
+      "sha256": "fa04cc2f36336031414891e9c8a9b029c78f1b65a20b9dd5e406a3a1f6f8926c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jas",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JAS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/60_Jas.usfm",
+      "fileName": "malov-60_Jas.usfm",
+      "sha256": "0869c489d71d10d3427197275d2c127ad350e02eb852e0488af8c4686ee5c2b1",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1pe",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/61_1Pe.usfm",
+      "fileName": "malov-61_1Pe.usfm",
+      "sha256": "a0525a5d38fb3173a404a9f758000f307e16c0265a0aaa75b16268c9260b27c3",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2pe",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/62_2Pe.usfm",
+      "fileName": "malov-62_2Pe.usfm",
+      "sha256": "27841689077266bbdb6bc39e9c2067ea6b27b154d715e70ffd6b5fc8f5225eb2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-1jn",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 1JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/63_1Jn.usfm",
+      "fileName": "malov-63_1Jn.usfm",
+      "sha256": "2ca35a5ddec642683c3ca1ba0dc7d3872f10f4e4101c3e9920a9922982776b40",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-2jn",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 2JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/64_2Jn.usfm",
+      "fileName": "malov-64_2Jn.usfm",
+      "sha256": "582a3f7646035190221a1f4fdeee2829a5ab40272cec9a4d4d7e0a4fc67aa5ab",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-3jn",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for 3JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/65_3Jn.usfm",
+      "fileName": "malov-65_3Jn.usfm",
+      "sha256": "06050456a8d359ab1ab6e8f76057128352e3afaeea966bb84a2f44371454a9cd",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-jud",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for JUD",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/66_Jud.usfm",
+      "fileName": "malov-66_Jud.usfm",
+      "sha256": "869e1384605ac96efea7c104b08e4b0dc53d8a0da9ac9cce34750d412243d1b8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "malov-rev",
+      "description": "Malayalam Bible Sathyavedapusthakam (1910), digitised by TFBF in modern script: USFM for REV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910/0b5e645a588cf53aa65cd86bf9a0d2bda01ba309/usfm1910/67_Rev.usfm",
+      "fileName": "malov-67_Rev.usfm",
+      "sha256": "c04bc059a5f781143bb16c430dc471eada88273098ab107ffc445a2b1f23bd9e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1910, and marked public domain in every file by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910"
+    },
+    {
+      "id": "telov-gen",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for GEN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/01_GENFBte.usfm",
+      "fileName": "telov-01_GENFBte.usfm",
+      "sha256": "23d77601250e05dda0886763c7b80da687f653d9c5ad4ebdba795b3868672fb8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-exo",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for EXO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/02_EXOFBte.usfm",
+      "fileName": "telov-02_EXOFBte.usfm",
+      "sha256": "086866bd59d6641d2fb776e719dcd34568137fecdf5849ca3aea622e071deff5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-lev",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for LEV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/03_LEVFBte.usfm",
+      "fileName": "telov-03_LEVFBte.usfm",
+      "sha256": "bf86f1a10848e2b1d540c059cfb3e597363e4c141e7db5f6c10ff5428ada2abb",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-num",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for NUM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/04_NUMFBte.usfm",
+      "fileName": "telov-04_NUMFBte.usfm",
+      "sha256": "1f2f21001d8d1242ff522e7c382940ecc3be7e74b449c48bf69b1dadb9ec3e5c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-deu",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for DEU",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/05_DEUFBte.usfm",
+      "fileName": "telov-05_DEUFBte.usfm",
+      "sha256": "039007a4e756905df89399ef8c70259798a3d1671e890ecabdb61d04a5776d75",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jos",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/06_JOSFBte.usfm",
+      "fileName": "telov-06_JOSFBte.usfm",
+      "sha256": "4040c9394b00666c1545ce7f1817869f8dae93e18d64f5fbb46e6e3e6bfdefe7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jdg",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JDG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/07_JDGFBte.usfm",
+      "fileName": "telov-07_JDGFBte.usfm",
+      "sha256": "90422e2e968d9cc26ff7195fd358bf61bc91d8de53043c8bc0b42826146be282",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-rut",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for RUT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/08_RUTFBte.usfm",
+      "fileName": "telov-08_RUTFBte.usfm",
+      "sha256": "26932574f036c626fe090ca6287715e7cdfb0dcd972482523a5c1104ee10add0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1sa",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/09_1SAFBte.usfm",
+      "fileName": "telov-09_1SAFBte.usfm",
+      "sha256": "dcaa192ce0e8a700202e3f1d8c829ab672a2d7ab8f7efc96fd956f213e639946",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2sa",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/10_2SAFBte.usfm",
+      "fileName": "telov-10_2SAFBte.usfm",
+      "sha256": "c3c21b18119d94cf5fbdd5af5c0e15b5269b50792a18823e2d83d4f748a76686",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1ki",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/11_1KIFBte.usfm",
+      "fileName": "telov-11_1KIFBte.usfm",
+      "sha256": "be800f62e4b2865559c6e861406db6126adcc11ea09217644489b76ba7f36991",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2ki",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/12_2KIFBte.usfm",
+      "fileName": "telov-12_2KIFBte.usfm",
+      "sha256": "929c4b99db69441545e7919633dd37e097c9292a4583e230d2aee49c19ac639b",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1ch",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/13_1CHFBte.usfm",
+      "fileName": "telov-13_1CHFBte.usfm",
+      "sha256": "55911d5860094b3e58eb98453e32a05e4a2ed1f2f749d1b5e0f96ae31639e545",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2ch",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/14_2CHFBte.usfm",
+      "fileName": "telov-14_2CHFBte.usfm",
+      "sha256": "a86ac6ee236751558d31a240e378c945ee0c0036fb7b03a15153ca873c569ad6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-ezr",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for EZR",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/15_EZRFBte.usfm",
+      "fileName": "telov-15_EZRFBte.usfm",
+      "sha256": "ad511631ab05eb82635a3ba5ef5bf490d925e62e6c22b00eff922bcf23271bf1",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-neh",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for NEH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/16_NEHFBte.usfm",
+      "fileName": "telov-16_NEHFBte.usfm",
+      "sha256": "8b93a9007160281947e8aaec2f070d7bb095eda88c28b0933b3e1c88c9678e68",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-est",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for EST",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/17_ESTFBte.usfm",
+      "fileName": "telov-17_ESTFBte.usfm",
+      "sha256": "8de971a64399eeaf4c4dceb22368e30d56fd8f3b4fa46adc8c9dfa9a31e13159",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-job",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JOB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/18_JOBFBte.usfm",
+      "fileName": "telov-18_JOBFBte.usfm",
+      "sha256": "85277f144d62e4f3f0ecb2ab4255780c06d1a61d3ac0240e6fe19f3278b832af",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-psa",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for PSA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/19_PSAFBte.usfm",
+      "fileName": "telov-19_PSAFBte.usfm",
+      "sha256": "9e3286c6a9eef53fa5fd896b9aea367fb4191618150e4eeb06edb2e22ba32835",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-pro",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for PRO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/20_PROFBte.usfm",
+      "fileName": "telov-20_PROFBte.usfm",
+      "sha256": "546c7f3582b75900a8bcca2da67873441eca1f3b99f2337254e752f444d967ef",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-ecc",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for ECC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/21_ECCFBte.usfm",
+      "fileName": "telov-21_ECCFBte.usfm",
+      "sha256": "ff20606f2ffb8f0f547076e3a16465c018ee5e6a83ec3ad929606e7519672bb7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-sng",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for SNG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/22_SNGFBte.usfm",
+      "fileName": "telov-22_SNGFBte.usfm",
+      "sha256": "8f71d0667eb16c13ef68e92941e189cabafb309b1ab3606f329e7cdf11b9731f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-isa",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for ISA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/23_ISAFBte.usfm",
+      "fileName": "telov-23_ISAFBte.usfm",
+      "sha256": "90a6f363cd1477eebce76149e8149a3942a202179b3e3aeab9a136a368fba3ff",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jer",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JER",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/24_JERFBte.usfm",
+      "fileName": "telov-24_JERFBte.usfm",
+      "sha256": "2c8ac11b61412c35dd6af20c875e18896f526f7ed24eeb6bdc243676f4033e20",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-lam",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for LAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/25_LAMFBte.usfm",
+      "fileName": "telov-25_LAMFBte.usfm",
+      "sha256": "7028548993ee07a048707be1509fd7333cea0ea39f34dcf7f7696b2064d4c579",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-ezk",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for EZK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/26_EZKFBte.usfm",
+      "fileName": "telov-26_EZKFBte.usfm",
+      "sha256": "00ca92c685f2b40d30ab01220ec42581b563cf5b87d0c041122de2afca99a31d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-dan",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for DAN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/27_DANFBte.usfm",
+      "fileName": "telov-27_DANFBte.usfm",
+      "sha256": "3637857022055d8a3c7941a5531e9210121b9e940b7bff7cead412c6f4ecb270",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-hos",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for HOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/28_HOSFBte.usfm",
+      "fileName": "telov-28_HOSFBte.usfm",
+      "sha256": "4b89b33dea117dc43c28a063ea8d801a31880349ef2ccbbb7961af2657484e23",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jol",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JOL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/29_JOLFBte.usfm",
+      "fileName": "telov-29_JOLFBte.usfm",
+      "sha256": "3de999b40af0f5c1f0376f10c0e4cc8054849c26ed490466717fa466d401c7c5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-amo",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for AMO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/30_AMOFBte.usfm",
+      "fileName": "telov-30_AMOFBte.usfm",
+      "sha256": "ae40f25aa9f6084bf6dc91bbd7eba1bc78a5979a425786c68ab807d8e9491e89",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-oba",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for OBA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/31_OBAFBte.usfm",
+      "fileName": "telov-31_OBAFBte.usfm",
+      "sha256": "bd46913e169e7baf3fb504bb1ce9280581b66aa11350dccf04b7a223d7ebfaec",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jon",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JON",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/32_JONFBte.usfm",
+      "fileName": "telov-32_JONFBte.usfm",
+      "sha256": "4a6e33fc5c42b0cdb1d5f43a11de613100bcd2f30e41b95f7f5ae1ae7f711d5d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-mic",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for MIC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/33_MICFBte.usfm",
+      "fileName": "telov-33_MICFBte.usfm",
+      "sha256": "65262f357f99c1984b3eccb2f71d9714adcf9424969ed1b872074d5a34512005",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-nam",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for NAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/34_NAMFBte.usfm",
+      "fileName": "telov-34_NAMFBte.usfm",
+      "sha256": "56d5ce549e2fbf683c3f5e575ab79147249059a4cb51e62425833af18d6ef303",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-hab",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for HAB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/35_HABFBte.usfm",
+      "fileName": "telov-35_HABFBte.usfm",
+      "sha256": "a7264591c147a964bd07b14dfcd1fe14f8cb73653ae338ebf899cecfc933a989",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-zep",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for ZEP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/36_ZEPFBte.usfm",
+      "fileName": "telov-36_ZEPFBte.usfm",
+      "sha256": "950f1f718f193f9b92a84ab219a72911cb95f29ded8323ef1c51640ce9a05e67",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-hag",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for HAG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/37_HAGFBte.usfm",
+      "fileName": "telov-37_HAGFBte.usfm",
+      "sha256": "191131a0a2a78e8744ad997d6a1c86f6e03f15d950b3d79afb064544a56522f5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-zec",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for ZEC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/38_ZECFBte.usfm",
+      "fileName": "telov-38_ZECFBte.usfm",
+      "sha256": "5a17859c28ed67e520ec2183b773c07527879a1a95aad381a29b80200e9eefd8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-mal",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for MAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/39_MALFBte.usfm",
+      "fileName": "telov-39_MALFBte.usfm",
+      "sha256": "dd0e41353aee081b653ddc3c11f95e53b80e9542105430a5e308b2cacfd31602",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-mat",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for MAT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/41_MATFBte.usfm",
+      "fileName": "telov-41_MATFBte.usfm",
+      "sha256": "91c4decfbb388930f33d684f1cccee1d8223f3916e315582ca6ca407ca502925",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-mrk",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for MRK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/42_MRKFBte.usfm",
+      "fileName": "telov-42_MRKFBte.usfm",
+      "sha256": "6491f8568100b9ff920cad5d10931b586e3293ad518756512007cf0d548e748f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-luk",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for LUK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/43_LUKFBte.usfm",
+      "fileName": "telov-43_LUKFBte.usfm",
+      "sha256": "ca7cdd4accd02cb1449ae1472a1f021b345d39dc946b8f8b4bba9f2a42e0d51f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jhn",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JHN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/44_JHNFBte.usfm",
+      "fileName": "telov-44_JHNFBte.usfm",
+      "sha256": "11b509e94aa00afc257f49792fe3e2491bbbed813d0ac844e65f853e270170d8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-act",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for ACT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/45_ACTFBte.usfm",
+      "fileName": "telov-45_ACTFBte.usfm",
+      "sha256": "1d47e984f2ca1e989e65c22c29d759ebff9d9b964f7e5762a50646a812c9d77a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-rom",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for ROM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/46_ROMFBte.usfm",
+      "fileName": "telov-46_ROMFBte.usfm",
+      "sha256": "2a1684b3aa413cc9f6bc0c69fc9b41888c15eabee8328ac30d63a3e6315d536c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1co",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/47_1COFBte.usfm",
+      "fileName": "telov-47_1COFBte.usfm",
+      "sha256": "5f869f07fd426e3ada490c92e656d9aec83cfe07810a786f7658d8ce2edfcd0c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2co",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/48_2COFBte.usfm",
+      "fileName": "telov-48_2COFBte.usfm",
+      "sha256": "87f8e67b6ece01e706f1625fc6581d9901a7313cd746dd8f737c983527c27b57",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-gal",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for GAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/49_GALFBte.usfm",
+      "fileName": "telov-49_GALFBte.usfm",
+      "sha256": "06f70d6a88e0b7e251928ba8fc434d6bc961fb63f00468f85c5f56a5d7aa97ae",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-eph",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for EPH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/50_EPHFBte.usfm",
+      "fileName": "telov-50_EPHFBte.usfm",
+      "sha256": "7e085806809e7a96f25a3f492b084d4cde8f589b10a027b0882b7a52c20f029a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-php",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for PHP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/51_PHPFBte.usfm",
+      "fileName": "telov-51_PHPFBte.usfm",
+      "sha256": "54f438dc2424b2227e5840c80353dadc45db0d05ffb203c6b47b8cd79fcb642e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-col",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for COL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/52_COLFBte.usfm",
+      "fileName": "telov-52_COLFBte.usfm",
+      "sha256": "95aa164eb22fad6eaf6c1c0a9f90ac2e7e23bf1d100851af57e813063d4302ac",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1th",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/53_1THFBte.usfm",
+      "fileName": "telov-53_1THFBte.usfm",
+      "sha256": "984f44024c1f2d8379132bb80cc846dc4b1831995592b882dccc77969e116757",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2th",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/54_2THFBte.usfm",
+      "fileName": "telov-54_2THFBte.usfm",
+      "sha256": "b6377e27df1fbc2dd17b46841835571067eb8e7bb1087c7ac6fecd2a06f12672",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1ti",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/55_1TIFBte.usfm",
+      "fileName": "telov-55_1TIFBte.usfm",
+      "sha256": "c524378708cfcc2d783dcadf4131fd0a39f1a8cfacfe83adf25207c18fba976d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2ti",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/56_2TIFBte.usfm",
+      "fileName": "telov-56_2TIFBte.usfm",
+      "sha256": "c24aa55477c49e846d46f10505b0d86900c307d8c1b94ffc7cb215cf2f81cac8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-tit",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for TIT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/57_TITFBte.usfm",
+      "fileName": "telov-57_TITFBte.usfm",
+      "sha256": "35f92f3d1227ac14a28f3a591a5ed0e52b0ef21e3d72244493a52e1117bf6111",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-phm",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for PHM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/58_PHMFBte.usfm",
+      "fileName": "telov-58_PHMFBte.usfm",
+      "sha256": "dd69bd2a4683491f578a7cf4a23c2216d1c61b85de162e843101101bb8c70cf8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-heb",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for HEB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/59_HEBFBte.usfm",
+      "fileName": "telov-59_HEBFBte.usfm",
+      "sha256": "8e260a091e4009fd237969bcbb72883a8e3556aff87885695ceed26dc904eea4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jas",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JAS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/60_JASFBte.usfm",
+      "fileName": "telov-60_JASFBte.usfm",
+      "sha256": "5541b5d7964e2d1219744b0264c82847d43515234baab56f79c6857cd9b6c9ec",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1pe",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/61_1PEFBte.usfm",
+      "fileName": "telov-61_1PEFBte.usfm",
+      "sha256": "bdc0181259a98aa1df06da39dd74c31ee7f988bbff21b9c955654a6d11492748",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2pe",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/62_2PEFBte.usfm",
+      "fileName": "telov-62_2PEFBte.usfm",
+      "sha256": "9ce7c8122ef87820aed95a82e06126bc6b5769c539eb6ef91a66037e07377253",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-1jn",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 1JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/63_1JNFBte.usfm",
+      "fileName": "telov-63_1JNFBte.usfm",
+      "sha256": "b886afc6270f5d2607f8cce663d0a9250a82cbfaa5f9c22467e463f377d6b1c3",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-2jn",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 2JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/64_2JNFBte.usfm",
+      "fileName": "telov-64_2JNFBte.usfm",
+      "sha256": "8ed542ca31c0b4d7e1a242920bb624f66616d15a6cf42170ad7e3eecb7f1d420",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-3jn",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for 3JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/65_3JNFBte.usfm",
+      "fileName": "telov-65_3JNFBte.usfm",
+      "sha256": "31227e1e6a18943460581ee6f1f15b47e9da6ade1091e5fc6b67258a3fa92487",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-jud",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for JUD",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/66_JUDFBte.usfm",
+      "fileName": "telov-66_JUDFBte.usfm",
+      "sha256": "811d444525eb112920e760b40c8f1a084165993fdb9ff8df25fea457b9aad6c7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "telov-rev",
+      "description": "Telugu Bible Old Version (1929), digitised by TFBF: USFM for REV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Telugu-1929/8d9f7541dc01046939cd75fe02da256d8a022b88/usfm/67_REVFBte.usfm",
+      "fileName": "telov-67_REVFBte.usfm",
+      "sha256": "d47d63e94ee8b31ab0cfed3eeb1df735c1c69f989414bc31b22997f929337816",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (Published in: 1929, digitisation MIT, © 2019 TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Telugu-1929"
+    },
+    {
+      "id": "kanov-gen",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for GEN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/01_GENFBka.usfm",
+      "fileName": "kanov-01_GENFBka.usfm",
+      "sha256": "f4668cee78f90c488c05c101fee98256bcb2c7145fe54bf3270ad64821be9c95",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-exo",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for EXO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/02_EXOFBka.usfm",
+      "fileName": "kanov-02_EXOFBka.usfm",
+      "sha256": "834aa331a545a684a6b3360cdd2ee93fd77c77d97e6047f53e1127841f99b398",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-lev",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for LEV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/03_LEVFBka.usfm",
+      "fileName": "kanov-03_LEVFBka.usfm",
+      "sha256": "c6695c97edbf75f0f0847fcfd1606d580ba6fd1ca3758a2f94a130ff0d0ac06f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-num",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for NUM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/04_NUMFBka.usfm",
+      "fileName": "kanov-04_NUMFBka.usfm",
+      "sha256": "7814b0a9dd4ddf00bc2716b5d735df27c9ea9d48251b06ca32714cf26fe448a6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-deu",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for DEU",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/05_DEUFBka.usfm",
+      "fileName": "kanov-05_DEUFBka.usfm",
+      "sha256": "b88e332618d789a5c3ac2eb4e5a596873d0c6280e94a976318fbb5d20791b6ee",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jos",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/06_JOSFBka.usfm",
+      "fileName": "kanov-06_JOSFBka.usfm",
+      "sha256": "79fb7fc8f3ad0b81c4fafb93d59e2ef9b2569c6c77c642d74cddb9868e8b4f22",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jdg",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JDG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/07_JDGFBka.usfm",
+      "fileName": "kanov-07_JDGFBka.usfm",
+      "sha256": "767d0af71288f38b7d1e35f1e6fa10ab86e0f675ddf890012a9da680aab0cd46",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-rut",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for RUT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/08_RUTFBka.usfm",
+      "fileName": "kanov-08_RUTFBka.usfm",
+      "sha256": "1e7a32c0421f01855d85f7d966bebca68e76f7c6e800ba53b9288e45cf35b30c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1sa",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/09_1SAFBka.usfm",
+      "fileName": "kanov-09_1SAFBka.usfm",
+      "sha256": "e37b3303b354481d1fcfe711492ff3eb62bd1a8519dc373781a84ed86beeb220",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2sa",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/10_2SAFBka.usfm",
+      "fileName": "kanov-10_2SAFBka.usfm",
+      "sha256": "48f4016e31c91a0b590a8bda1eb0bd0f87baa7eebc78ba0a6034f7bd202905bd",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1ki",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/11_1KIFBka.usfm",
+      "fileName": "kanov-11_1KIFBka.usfm",
+      "sha256": "146193a57d547be55af173fc5f398173c6d19a4eb6d9468c710fdb3b42b3b6ee",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2ki",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/12_2KIFBka.usfm",
+      "fileName": "kanov-12_2KIFBka.usfm",
+      "sha256": "7cf975f76e7624703157f097844a730ca1a0191077d3c3c2fc178b7cb83dd807",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1ch",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/13_1CHFBka.usfm",
+      "fileName": "kanov-13_1CHFBka.usfm",
+      "sha256": "dad59c023b6550c874b77063a2be277423cc74c14802d89cc5bd674f0a366db6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2ch",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/14_2CHFBka.usfm",
+      "fileName": "kanov-14_2CHFBka.usfm",
+      "sha256": "fa1c1c1678e96319e520ee3fdd92e725213ab03430b24b4ee5379632cbd87367",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-ezr",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for EZR",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/15_EZRFBka.usfm",
+      "fileName": "kanov-15_EZRFBka.usfm",
+      "sha256": "69528213ae191a1fabad70a1684f354a646177ca40343a6430fa6715f77563e0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-neh",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for NEH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/16_NEHFBka.usfm",
+      "fileName": "kanov-16_NEHFBka.usfm",
+      "sha256": "773e4cac2ccbcaf92b71313b5c806f84f53e16ae97c419a9825447204c31db9e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-est",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for EST",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/17_ESTFBka.usfm",
+      "fileName": "kanov-17_ESTFBka.usfm",
+      "sha256": "c8f362168720ce9998bf65d5d3f42ae67f9a47de7aa59a7a2ca3db7c0ec413e7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-job",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JOB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/18_JOBFBka.usfm",
+      "fileName": "kanov-18_JOBFBka.usfm",
+      "sha256": "c047a4ca52f0477251c426a64172ebdcfeaef45bca34f4efa65a4b11f07537b4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-psa",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for PSA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/19_PSAFBka.usfm",
+      "fileName": "kanov-19_PSAFBka.usfm",
+      "sha256": "845958d7de90ed750555780cfea7b98d1a7f8370a205449a0aa99acaaa004196",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-pro",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for PRO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/20_PROFBka.usfm",
+      "fileName": "kanov-20_PROFBka.usfm",
+      "sha256": "3f2d9c34d8e7a1ac1929cc9553c63c902d46966d286215ece5516d852ff94cd5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-ecc",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for ECC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/21_ECCFBka.usfm",
+      "fileName": "kanov-21_ECCFBka.usfm",
+      "sha256": "c5a1a1c4e58ece6df7f697e798904e26b61835e91888eaf53c0da2ba535f7cd2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-sng",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for SNG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/22_SNGFBka.usfm",
+      "fileName": "kanov-22_SNGFBka.usfm",
+      "sha256": "eef1756b6c02c36e3bcd2bd2a578aa000353e9906782a50e9abf0f014f4dc691",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-isa",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for ISA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/23_ISAFBka.usfm",
+      "fileName": "kanov-23_ISAFBka.usfm",
+      "sha256": "6d760ff7d8a055d553cb8a6aaccd4ce27c8f181cae7f465099fdbaa952b6a14b",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jer",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JER",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/24_JERFBka.usfm",
+      "fileName": "kanov-24_JERFBka.usfm",
+      "sha256": "ae50e588c3a117ad4a2f9a3baac68705a28c413825496fa92b83f4100036a237",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-lam",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for LAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/25_LAMFBka.usfm",
+      "fileName": "kanov-25_LAMFBka.usfm",
+      "sha256": "1116f7fcc4a67b0693e9e4c41307e813a2e8fef270da0a3c30f56a39c02958df",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-ezk",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for EZK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/26_EZKFBka.usfm",
+      "fileName": "kanov-26_EZKFBka.usfm",
+      "sha256": "d145281018343038a05e4744c837960e31f9403a164dca01dcb649c88c252467",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-dan",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for DAN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/27_DANFBka.usfm",
+      "fileName": "kanov-27_DANFBka.usfm",
+      "sha256": "c9ad8f43482bcacc55173d90a48bc03dd05a93d1840620a03ab75caf466d9500",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-hos",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for HOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/28_HOSFBka.usfm",
+      "fileName": "kanov-28_HOSFBka.usfm",
+      "sha256": "7e53f1fb7833b2c5e039dc5e2e2703d618dcb8e64c79bbde046d2902dfa83ac5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jol",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JOL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/29_JOLFBka.usfm",
+      "fileName": "kanov-29_JOLFBka.usfm",
+      "sha256": "c6437e5ebb7294dc0fd951a8d5cac7719c1267d2ed452d39b867ae4c588730a6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-amo",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for AMO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/30_AMOFBka.usfm",
+      "fileName": "kanov-30_AMOFBka.usfm",
+      "sha256": "7baeeba7df958616cc283bf743b2976127b5629458f3c0267bb641d1abc13304",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-oba",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for OBA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/31_OBAFBka.usfm",
+      "fileName": "kanov-31_OBAFBka.usfm",
+      "sha256": "b2ab43752d22b39778a5e821b5938779aa8c18fbf6bc8ab73eefadd424fd4c4b",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jon",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JON",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/32_JONFBka.usfm",
+      "fileName": "kanov-32_JONFBka.usfm",
+      "sha256": "f0f9080cb2df05be966e76cc001aaaba6438d89d86917759f91899363262af1a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-mic",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for MIC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/33_MICFBka.usfm",
+      "fileName": "kanov-33_MICFBka.usfm",
+      "sha256": "3e0888a0ec998599d096618926cb2b31c2286e15cd2df87f5c45fec74a543822",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-nam",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for NAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/34_NAMFBka.usfm",
+      "fileName": "kanov-34_NAMFBka.usfm",
+      "sha256": "92a8fda300d87a248075e7001202762825201be7e6af4953bc0b656fb924fa24",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-hab",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for HAB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/35_HABFBka.usfm",
+      "fileName": "kanov-35_HABFBka.usfm",
+      "sha256": "e48f6e6868c7f98acec6484823dcb53152245aaacdbdd62efee1d85feb3167ba",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-zep",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for ZEP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/36_ZEPFBka.usfm",
+      "fileName": "kanov-36_ZEPFBka.usfm",
+      "sha256": "7d1cc11d61f809d285c86fb867a72a686f8cfb295b3899e46ce80d9c7d084ffc",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-hag",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for HAG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/37_HAGFBka.usfm",
+      "fileName": "kanov-37_HAGFBka.usfm",
+      "sha256": "4f15bbe070b7bbf80d045513113751349a610551f465099ed4411e50cd68bdc2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-zec",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for ZEC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/38_ZECFBka.usfm",
+      "fileName": "kanov-38_ZECFBka.usfm",
+      "sha256": "c1f80397690cdb822db45330e6cc23e57f3a74edbdbdb7f843ca627b7978447e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-mal",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for MAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/39_MALFBka.usfm",
+      "fileName": "kanov-39_MALFBka.usfm",
+      "sha256": "6fab47b36ce7dfef15ffa04794aa100184b40f6484ae276cb6d6048c05cd1379",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-mat",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for MAT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/41_MATFBka.usfm",
+      "fileName": "kanov-41_MATFBka.usfm",
+      "sha256": "0236814330797c8d9454d033a7072a9aab585108dbf468b6ff937c8e589e59ab",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-mrk",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for MRK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/42_MRKFBka.usfm",
+      "fileName": "kanov-42_MRKFBka.usfm",
+      "sha256": "ccc4607771423a7cd9d3ca764f9f497728096d1bb810af95e284d234ce45f457",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-luk",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for LUK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/43_LUKFBka.usfm",
+      "fileName": "kanov-43_LUKFBka.usfm",
+      "sha256": "a753eff8068718def75bfa9b092485fdcb545a1828318450b85b59d5c0a6f3f8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jhn",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JHN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/44_JHNFBka.usfm",
+      "fileName": "kanov-44_JHNFBka.usfm",
+      "sha256": "dc2ef2450d42caad0bb9b8bdabb3b33f6a9a2652c09976c18b0163f0f91f0054",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-act",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for ACT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/45_ACTFBka.usfm",
+      "fileName": "kanov-45_ACTFBka.usfm",
+      "sha256": "559c173cf022b2d9126d948eea85b121c0b024b10105c079ea464f11c47bf3d5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-rom",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for ROM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/46_ROMFBka.usfm",
+      "fileName": "kanov-46_ROMFBka.usfm",
+      "sha256": "9e42f3e232e74a4780f23a4ecf86a98ab7b5340aeb0258aa5248c936bb5fbd08",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1co",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/47_1COFBka.usfm",
+      "fileName": "kanov-47_1COFBka.usfm",
+      "sha256": "6b466ba3eed91176bfb436af9b9db37b7251b0a835cd2e923df77873b463340b",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2co",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/48_2COFBka.usfm",
+      "fileName": "kanov-48_2COFBka.usfm",
+      "sha256": "85484c26f1dd21bf2e1ffffb19797a75a8b5c6fd457b020653ff37d909089c83",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-gal",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for GAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/49_GALFBka.usfm",
+      "fileName": "kanov-49_GALFBka.usfm",
+      "sha256": "4978f704ac19f8aef78e943f7a820078d927b64d3e01f6c200465eaf18b2c196",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-eph",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for EPH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/50_EPHFBka.usfm",
+      "fileName": "kanov-50_EPHFBka.usfm",
+      "sha256": "b9c3bd9b5bde0f782409343485911448a5acd0db40f4dd961a9058b9cfed0379",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-php",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for PHP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/51_PHPFBka.usfm",
+      "fileName": "kanov-51_PHPFBka.usfm",
+      "sha256": "d42c847ab192ea55ac7bd2ceb7ed87ba5d79a76e8abc473bc5e5271f16d244e0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-col",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for COL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/52_COLFBka.usfm",
+      "fileName": "kanov-52_COLFBka.usfm",
+      "sha256": "0f4e88b27740e1aa24eb9e6310b9049a91290f41a3e104605af1afdc61912237",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1th",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/53_1THFBka.usfm",
+      "fileName": "kanov-53_1THFBka.usfm",
+      "sha256": "31922babc7a80d41151ac54541415d0a44bdecaaacae283a159f532674ed0464",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2th",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/54_2THFBka.usfm",
+      "fileName": "kanov-54_2THFBka.usfm",
+      "sha256": "5270d03c88f8d966be6e8be6e52c54d997162b2d3ce242270354e0853aeb2883",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1ti",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/55_1TIFBka.usfm",
+      "fileName": "kanov-55_1TIFBka.usfm",
+      "sha256": "1ef3789e322d0494bec4d5d2c7989a71c2d0e41a8fa2a9e79dcf93b4415eb581",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2ti",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/56_2TIFBka.usfm",
+      "fileName": "kanov-56_2TIFBka.usfm",
+      "sha256": "3a5305bf7590e3d474fe43c977af06c76e5357ca49ea52dac8f57615dbed8c0a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-tit",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for TIT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/57_TITFBka.usfm",
+      "fileName": "kanov-57_TITFBka.usfm",
+      "sha256": "c3dca2a9c8502783ca621db1a20eec57a7117178b44ba5bb22337f53cf8e116c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-phm",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for PHM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/58_PHMFBka.usfm",
+      "fileName": "kanov-58_PHMFBka.usfm",
+      "sha256": "bb31808c6ff72715e6a9f5cae7e769e7b774b0f1c051063ef67da0cda4d7d453",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-heb",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for HEB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/59_HEBFBka.usfm",
+      "fileName": "kanov-59_HEBFBka.usfm",
+      "sha256": "5b91e2baa3ae503460ffd3709387bf13c90bc86d7b7fafc30990887381c25365",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jas",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JAS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/60_JASFBka.usfm",
+      "fileName": "kanov-60_JASFBka.usfm",
+      "sha256": "accb815d74e38d4df15d26de1fca055806ad4593fad431e041fb39c8cfd861e5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1pe",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/61_1PEFBka.usfm",
+      "fileName": "kanov-61_1PEFBka.usfm",
+      "sha256": "fae1ce06b229220b0333d7742f608d32fad39c50bcef497039f32dc7983c1f8d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2pe",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/62_2PEFBka.usfm",
+      "fileName": "kanov-62_2PEFBka.usfm",
+      "sha256": "4fef3ce3f459a2cae046aece2e4183a66ef7003152fa93942e57c43aa3b8b46e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-1jn",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 1JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/63_1JNFBka.usfm",
+      "fileName": "kanov-63_1JNFBka.usfm",
+      "sha256": "38d71d46e1149e1a3985664fa0279eebbf1da876d4fead40cfaea2ba224b2c78",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-2jn",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 2JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/64_2JNFBka.usfm",
+      "fileName": "kanov-64_2JNFBka.usfm",
+      "sha256": "d1580bc132df59c4c8d7ed6af813d8f305b4b54c5749802fa6e582ed45ecaa63",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-3jn",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for 3JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/65_3JNFBka.usfm",
+      "fileName": "kanov-65_3JNFBka.usfm",
+      "sha256": "e5fd266970ceacb9788b133c6c858ba489928cbd4baa7e27233cc97022c42ac1",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-jud",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for JUD",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/66_JUDFBka.usfm",
+      "fileName": "kanov-66_JUDFBka.usfm",
+      "sha256": "1ffb1509d5e7bb7f1b24cb209de7784b44c980c106b26a11e428600796f3df29",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
+      "id": "kanov-rev",
+      "description": "Kannada Bible Old Version (BSI 1951), digitised by TFBF: USFM for REV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Kannada-1951/363df9ad4a2e54c26ac82a8ee031e04928dbe447/usfm/67_REVFBka.usfm",
+      "fileName": "kanov-67_REVFBka.usfm",
+      "sha256": "1e1ee5b33f385345d0cd858f920799d2e439fc740531e2620a6a9ee592ecbd60",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: published 1951 by the Bible Society of India and Ceylon)",
+      "homepage": "https://github.com/tfbf/Bible-Kannada-1951"
+    },
+    {
       "id": "grctr",
       "description": "Greek New Testament, Textus Receptus, eBible.org edition, verse-per-line text in a ZIP archive",
       "url": "https://ebible.org/Scriptures/grctr_vpl.zip",

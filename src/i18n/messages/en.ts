@@ -79,6 +79,33 @@ export const en = {
     '13 verses, the edition’s own verse numbers taken out of 2, a stray character out of ' +
     'Genesis 4:1, and spacing tidied; no word was altered. The digitisation leaves out the ' +
     'psalm titles.',
+  'attribution.malov':
+    'Scripture text: സത്യവേദപുസ്തകം — the Malayalam Bible (Sathyavedapusthakam), 1910 ' +
+    'edition, published by the British and Foreign Bible Society and today by the Bible ' +
+    'Society of India; public domain. Digitised in modern script by volunteers of The Free ' +
+    'Bible Foundation (TFBF), ' +
+    'https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910. Changed: set in KJV ' +
+    'verse numbering where the edition numbers differently, with the passages it prints as ' +
+    'one verse kept together, and the brackets it sets around a doubtful passage repeated on ' +
+    'each of its verses; no word was altered.',
+  'attribution.telov':
+    'Scripture text: పరిశుద్ధ గ్రంథము — the Telugu Bible (Old Version), 1929 edition, ' +
+    'published today by the Bible Society of India; public domain. Digitised by The Free ' +
+    'Bible Foundation (TFBF), © 2019, MIT licence, https://github.com/tfbf/Bible-Telugu-1929. ' +
+    'Changed: set in KJV verse numbering where the edition or the digitisation numbers ' +
+    'differently, with the passages it prints as one verse kept together, and footnote ' +
+    'numbers whose notes the digitisation lacks taken out; no word was altered. The ' +
+    'digitisation has no text for Hebrews 13:25.',
+  'attribution.kanov':
+    'Scripture text: ಸತ್ಯವೇದವು — the Kannada Bible (Old Version), published by the Bible ' +
+    'Society of India and Ceylon in 1951; public domain in India. Digitised by The Free Bible ' +
+    'Foundation (TFBF), https://github.com/tfbf/Bible-Kannada-1951. Changed: verse numbers ' +
+    'and markup the digitisation has wrong read as the edition prints them, and set in KJV ' +
+    'verse numbering with the passages it prints as one verse kept together; the anusvara ' +
+    'typed as a zero read as the anusvara; stray brackets taken out; section headings left ' +
+    'out, and with them the psalm titles, which the digitisation marks as headings; no word ' +
+    'was altered. The digitisation has no text for seven verses, and some words carry its ' +
+    'typing errors.',
   'attribution.orig':
     'Scripture text: עברית · Ἑλληνικά. Old Testament: the Hebrew of the Leningrad Codex ' +
     '(Westminster Leningrad Codex 4.20, public domain), as corrected by Tyndale House and ' +
@@ -196,6 +223,12 @@ export const en = {
   'threads.incoming': 'Pointed from',
   'threads.both': 'Both',
   'threads.verse': (number: string) => `Verse ${number}: show its connections`,
+  // An edition that prints two verses as one sentence has both, under one number: the reader is
+  // pointed to it rather than told the verse is missing.
+  'verse.printedWith': (abbreviation: string, verse: string) =>
+    `In the ${abbreviation}, this verse is printed together with ${verse}.`,
+  'verse.lost': (abbreviation: string) =>
+    `The ${abbreviation} prints this verse, but the digitised text it comes from leaves it out.`,
   'threads.omitted': (abbreviation: string) =>
     `Omitted in the ${abbreviation} (not in the earliest manuscripts).`,
   'threads.spineHover': (count: string, plural: number) =>

@@ -3,15 +3,16 @@
 [![Bible Cross-References: 344,799 connections between 31,102 verses, from Genesis to Revelation](public/social-preview.jpg)](https://davidjeyapaul-a.github.io/bible-references/)
 
 See how the Bible is woven together, and read any passage with its connections in view — in
-English, in Tamil, or in the Hebrew and Greek it was written in.
+English, in Tamil, Malayalam, Telugu or Kannada, or in the Hebrew and Greek it was written in.
 
 **▶ [Open Bible Cross-References](https://davidjeyapaul-a.github.io/bible-references/)**
 
 This is a fork of Oleksii Trekhleb's
 [Bible Cross-References](https://github.com/trekhleb/bible-cross-references) (MIT), which built the
 visualizations, the data pipeline and nearly everything described here. This fork narrows the app
-to English and Tamil — Tamil Bibles and a Tamil interface — and adds the Hebrew Old Testament and
-Greek New Testament as a version of their own.
+to English and Tamil — Tamil Bibles and a Tamil interface — adds the Bible Society of India's
+Malayalam, Telugu and Kannada Bibles, and adds the Hebrew Old Testament and Greek New Testament as a
+version of their own.
 
 ## Why this exists
 
@@ -40,10 +41,13 @@ arcs](public/screenshots/arcs.jpg)
 - Zoom from the whole Bible down to single verses; hover a passage to see how many connections it
   has.
 - Search for any reference ("John 3:16", "Ps 23") or click a passage to see where its links land.
-- Read it in five versions — English (Berean Standard Bible, King James Version), Tamil (the Bible
-  Society of India's Old Version, and the Indian Revised Version) and the original Hebrew and
-  Greek — with the interface in English or Tamil; the choice is remembered and travels in the link
-  you share ([`?t=tamov`](https://davidjeyapaul-a.github.io/bible-references/?ref=John.3.16&t=tamov)).
+- Read it in eight versions — English (Berean Standard Bible, King James Version), Tamil (the Bible
+  Society of India's Old Version, and the Indian Revised Version), the Bible Society of India's
+  Malayalam, Telugu and Kannada Bibles, and the original Hebrew and Greek — with the interface in
+  English or Tamil. The version menu names each language in English and then in itself
+  ("Malayalam - മലയാളം"), and each Bible Society text is marked "BSI". The choice is remembered and
+  travels in the link you share
+  ([`?t=tamov`](https://davidjeyapaul-a.github.io/bible-references/?ref=John.3.16&t=tamov)).
 
 ### Focus a passage
 
@@ -224,6 +228,9 @@ The app is built on openly licensed datasets only:
 | Bible text       | [King James Version](https://ebible.org/Scriptures/details.php?id=eng-kjv2006) (KJV), the 1769 text, from eBible.org                                         | [Public domain](https://ebible.org/Scriptures/details.php?id=eng-kjv2006) (see the note below)                                           |
 | Bible text       | [Tamil Old Version](https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957) (OV, சத்திய வேதாகமம்), Bible Society of India and Ceylon, 1957, digitised by TFBF | Public domain in India (see the note below); digitisation [MIT](https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957/blob/main/LICENSE) |
 | Bible text       | [Indian Revised Version, Tamil](https://ebible.org/Scriptures/details.php?id=tamirv) (IRV), Bridge Connectivity Solutions, 2017/2019                         | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)                                                                          |
+| Bible text       | [Malayalam Bible](https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910) (BSI, സത്യവേദപുസ്തകം), 1910, digitised by TFBF                           | Public domain (see the note below)                                                                                                       |
+| Bible text       | [Telugu Bible](https://github.com/tfbf/Bible-Telugu-1929) (BSI, పరిశుద్ధ గ్రంథము), 1929, digitised by TFBF                                                   | Public domain; digitisation [MIT](https://github.com/tfbf/Bible-Telugu-1929/blob/master/LICENSE)                                         |
+| Bible text       | [Kannada Bible](https://github.com/tfbf/Bible-Kannada-1951) (BSI, ಸತ್ಯವೇದವು), Bible Society of India and Ceylon, 1951, digitised by TFBF                     | Public domain in India (see the note below)                                                                                              |
 | Bible text       | Hebrew Old Testament: [STEPBible TAHOT](https://STEPBible.github.io/STEPBible-Data), the Leningrad Codex (WLC 4.20) as corrected by Tyndale House            | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (the WLC itself is public domain)                                              |
 | Bible text       | Greek New Testament: [Textus Receptus](https://ebible.org/Scriptures/details.php?id=grctr), from eBible.org                                                  | [Public domain](https://ebible.org/Scriptures/details.php?id=grctr)                                                                      |
 | Cross-references | [OpenBible.info](https://www.openbible.info/labs/cross-references/), largely from the public-domain _Treasury of Scripture Knowledge_                        | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)                                                                                |
@@ -250,6 +257,29 @@ the build decodes 13 verses' stray HTML entities, takes the edition's own verse 
 verses joined to fit the KJV numbering, and a stray slash out of Genesis 4:1. The digitisation
 leaves out the psalm titles.
 
+A note on the Malayalam, Telugu and Kannada Bibles: these are the Bible Society of India's Old
+Versions, the Bibles each language's churches read from, in The Free Bible Foundation's volunteer
+digitisations — the same source as the Tamil Old Version. There is no Hindi Bible here: the Bible
+Society's Hindi text is not openly available, and only its text would do. The Malayalam (1910)
+and Telugu (1929) are old enough to be in the public domain everywhere; the Kannada (1951) is, like
+the Tamil, public domain in India and less certain elsewhere. The Malayalam and Kannada
+digitisations carry no licence file of their own; a faithful transcription of a public-domain text
+adds nothing to license, but that too is taken on the digitisers' word.
+
+All three follow the English Revised Version where it leaves out verses the earliest manuscripts
+lack, and all three number verses their own way in places. Every difference is listed, one place
+at a time, in [`scripts/data/lib/verse-maps.ts`](scripts/data/lib/verse-maps.ts), and was checked
+by reading the verses against the KJV and against the other Indian texts: a run of the edition's
+verses numbered on from somewhere else (Malayalam's Deuteronomy 13 starts with the KJV's 12:32), a
+passage it prints as one verse (kept together, and the other verses say "printed together with"
+rather than looking empty), and — in the Telugu and above all the Kannada — numbers and markup the
+digitisers typed wrong. A repair to the markup is checked to leave every letter of the text in
+place. What the build cannot do is supply words the digitisation never typed: Telugu Hebrews
+13:25 and seven Kannada verses (among them Isaiah 53:4) are empty in the source, and the app says
+so rather than calling them omitted. The Kannada digitisation also has typing errors inside some
+words, which are left as they are. **These three texts want a native reader's look** before the
+site is promoted to their readers.
+
 A note on the Indian Revised Version: a modern Tamil translation under CC BY-SA 4.0, so its credit
 and licence travel with every copy. It numbers the KJV's 3 John 1:14 as two verses; the build joins
 them back, and nothing else is changed.
@@ -274,13 +304,13 @@ every link.
 
 The smaller files are committed to [`data/raw/`](data/raw/) exactly as downloaded;
 [`data/sources.json`](data/sources.json) pins every source by SHA-256, and anything not committed
-(the larger archives — the eBible texts, the Tamil Old Version and the STEPBible data) is
+(the larger archives — the eBible texts, the four Indian Bible Society texts and the STEPBible data) is
 downloaded by the build and checked against its pin, so a dataset is never built from a file nobody vouched for. `npm run dev` and `npm run build` turn them into the
 app's
 datasets in `public/data/` (generated, git-ignored), validated against the canonical KJV
 versification (31,102 verses).
 
-The GitHub-hosted sources (STEPBible, the Tamil Old Version) are pinned to one commit, so their
+The GitHub-hosted sources (STEPBible and the four TFBF digitisations) are pinned to one commit, so their
 URLs name fixed content and an upstream correction cannot break a build. To adopt a newer upstream
 version (OpenBible.info updates its vote counts from time to time; for a GitHub source, change the
 commit in its URL first):
@@ -453,6 +483,18 @@ The code is released under the [MIT License](LICENSE), as the original project's
 > Scripture text: Indian Revised Version (IRV) Tamil, © 2017, 2019 Bridge Connectivity Solutions
 > Pvt. Ltd., <https://ebible.org/Scriptures/details.php?id=tamirv>, licensed under CC BY-SA 4.0.
 > Modified: 3 John 1:15 joined to 1:14, as the KJV numbers it.
+> Scripture text: സത്യവേദപുസ്തകം — the Malayalam Bible (Sathyavedapusthakam), 1910 edition,
+> published by the British and Foreign Bible Society and today by the Bible Society of India;
+> public domain. Digitised by The Free Bible Foundation (TFBF),
+> <https://github.com/tfbf/Bible-Malayalam-Sathyavedapusthakam-1910>. Modified: set in KJV verse
+> numbering, with passages printed as one verse kept together.
+> Scripture text: పరిశుద్ధ గ్రంథము — the Telugu Bible (Old Version), 1929 edition; public domain.
+> Digitised by TFBF, © 2019, MIT licence, <https://github.com/tfbf/Bible-Telugu-1929>. Modified: set
+> in KJV verse numbering, and footnote numbers without their notes taken out.
+> Scripture text: ಸತ್ಯವೇದವು — the Kannada Bible (Old Version), Bible Society of India and Ceylon,
+> 1951; public domain in India. Digitised by TFBF, <https://github.com/tfbf/Bible-Kannada-1951>.
+> Modified: mistyped verse numbers and markup read as the edition prints them, set in KJV verse
+> numbering, the anusvara typed as a zero read as the anusvara, stray brackets and headings taken out.
 > Scripture text: Hebrew Old Testament from the Leningrad Codex (WLC 4.20, public domain), as
 > corrected by Tyndale House and published by STEP Bible (CC BY 4.0),
 > <https://STEPBible.github.io/STEPBible-Data>. Modified: reassembled into KJV verse numbering, with

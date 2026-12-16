@@ -111,8 +111,8 @@ describe('grouping the translations by language', () => {
   it('lifts a language the browser asks for above the ones it does not', () => {
     // An interface language with no Bible of its own — the case the lift exists for — leaves the
     // registry to order the rest, unless the browser asks for one of them.
-    expect(order('fr')).toEqual(['en', 'ta', 'mul']);
-    expect(order('fr', ['ta-IN', 'fr-FR'])).toEqual(['ta', 'en', 'mul']);
+    expect(order('fr')).toEqual(['en', 'ta', 'ml', 'te', 'kn', 'mul']);
+    expect(order('fr', ['ta-IN', 'fr-FR'])).toEqual(['ta', 'en', 'ml', 'te', 'kn', 'mul']);
   });
 
   it('lifts a second language the browser asks for, which is the common case in a bilingual country', () => {
@@ -169,17 +169,34 @@ describe('TranslationMenu', () => {
    * this the whole feature can be disconnected by deleting one argument.
    */
   it('ranks the groups by what the browser asks for, not only by the interface language', async () => {
-    vi.spyOn(navigator, 'languages', 'get').mockReturnValue(['en-US', 'de-DE']);
+    vi.spyOn(navigator, 'languages', 'get').mockReturnValue(['en-US', 'kn-IN']);
     render(
       <TranslationMenu current={BSB} onChange={vi.fn()} localeId="en" onLocaleChange={vi.fn()} />,
     );
     await openMenu(/Translation/);
     const headings = screen.getByRole('radiogroup', { name: 'Translation' }).querySelectorAll('p');
+    // Each language named in English and then in itself; English once.
     expect([...headings].map((heading) => heading.textContent)).toEqual([
       'English',
-      'தமிழ்',
-      'עברית · Ἑλληνικά',
+      'Kannada - ಕನ್ನಡ',
+      'Tamil - தமிழ்',
+      'Malayalam - മലയാളം',
+      'Telugu - తెలుగు',
+      'Hebrew · Greek - עברית · Ἑλληνικά',
     ]);
+  });
+
+  it('names each BSI Bible by its language and its abbreviation', async () => {
+    render(
+      <TranslationMenu current={BSB} onChange={vi.fn()} localeId="en" onLocaleChange={vi.fn()} />,
+    );
+    await openMenu(/Translation/);
+    expect(
+      screen.getByRole('radio', { name: 'സത്യവേദപുസ്തകം (BSI), Malayalam - മലയാളം' }),
+    ).toBeDefined();
+    expect(
+      screen.getByRole('radio', { name: 'சத்திய வேதாகமம் (BSI), Tamil - தமிழ்' }),
+    ).toBeDefined();
   });
 
   it('marks the one in use', async () => {

@@ -11,7 +11,12 @@ const YEAR = new Date().getFullYear();
  * LICENSE credit the project it is forked from, trekhleb/bible-cross-references.
  */
 const REPOSITORY_URL = 'https://github.com/DavidJeyapaul-A/bible-references';
-const OWNER = { name: 'David Jeyapaul', url: 'https://github.com/DavidJeyapaul-A' };
+const OWNER = {
+  name: 'David Jeyapaul',
+  given: 'David',
+  family: 'Jeyapaul',
+  url: 'https://github.com/DavidJeyapaul-A',
+};
 
 interface SiteFooterProps {
   /** Page-specific credits, such as data attribution. */
@@ -30,7 +35,11 @@ export function SiteFooter({ children, className }: SiteFooterProps) {
     <footer className={className ? `${styles.footer} ${className}` : styles.footer}>
       <span className={styles.owner}>
         <span className={styles.copyright}>© {YEAR} · </span>
-        <a href={OWNER.url}>{OWNER.name}</a> ·{' '}
+        <a href={OWNER.url} title={OWNER.name} aria-label={OWNER.name}>
+          <span className={styles.ownerGiven}>{OWNER.given} </span>
+          {OWNER.family}
+        </a>{' '}
+        ·{' '}
         <a
           className={styles.source}
           href={REPOSITORY_URL}

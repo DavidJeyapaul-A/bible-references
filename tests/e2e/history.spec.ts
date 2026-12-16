@@ -28,11 +28,11 @@ function path(page: Page): string {
 async function chooseLanguage(page: Page, value: string): Promise<void> {
   await page
     .locator(ACTIVE)
-    .getByRole('button', { name: /Translation|Tradução/ })
+    .getByRole('button', { name: /Translation|மொழிபெயர்ப்பு/ })
     .click();
   await page
     .locator(ACTIVE)
-    .getByRole('combobox', { name: /Language|Idioma/ })
+    .getByRole('combobox', { name: /^(Language|மொழி)$/ })
     .selectOption(value);
 }
 
@@ -57,8 +57,8 @@ test.describe('browser history', () => {
     // And the Bible comes back with the language. `html[lang]` and the words are set by two
     // different statements, and the Bible by a third — asserting only the first would pass on an
     // English-worded page claiming to be Tamil, which is exactly what used to happen.
-    await expect(page.locator(ACTIVE).getByRole('button', { name: /Tradução/ })).toContainText(
-      'BLIVRE',
+    await expect(page.locator(ACTIVE).getByRole('button', { name: /மொழிபெயர்ப்பு/ })).toContainText(
+      'BSI',
     );
   });
 

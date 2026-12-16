@@ -29,7 +29,7 @@ test.describe('reading in Tamil', () => {
     await expect(page.locator(ACTIVE).getByRole('button', { name: TRANSLATION })).toBeVisible();
     // The Tamil Bible most readers know comes with the Tamil interface.
     await expect(page.locator(ACTIVE).getByRole('button', { name: TRANSLATION })).toContainText(
-      'OV',
+      'BSI',
     );
     await context.close();
   });
@@ -81,10 +81,19 @@ test.describe('choosing a language', () => {
       .getByRole('button', { name: /Translation/ })
       .click();
     const menu = page.locator(ACTIVE).getByRole('radiogroup', { name: 'Translation' });
+    // Each language named in English and then in itself, so that a reader can find a script
+    // they do not read, and a reader of it finds its own name.
     await expect(menu.getByText('English', { exact: true })).toBeVisible();
-    await expect(menu.getByText('தமிழ்', { exact: true })).toBeVisible();
-    // The Hebrew and Greek text is filed under the two languages it is in, each in its own script.
-    await expect(menu.getByText('עברית · Ἑλληνικά', { exact: true }).first()).toBeVisible();
+    for (const heading of [
+      'Tamil - தமிழ்',
+      'Malayalam - മലയാളം',
+      'Telugu - తెలుగు',
+      'Kannada - ಕನ್ನಡ',
+      // The Hebrew and Greek text, under the two languages it is in, each in its own script.
+      'Hebrew · Greek - עברית · Ἑλληνικά',
+    ]) {
+      await expect(menu.getByText(heading, { exact: true })).toBeVisible();
+    }
     await expect(menu.getByRole('radio', { name: /சத்திய வேதாகமம்/ })).toBeVisible();
     await expect(menu.getByRole('radio', { name: /இண்டியன் ரிவைஸ்டு வெர்ஸன்/ })).toBeVisible();
   });
@@ -146,7 +155,7 @@ test.describe('the Tamil pages', () => {
     await page.goto('./ta/');
     await waitForApp(page);
     await expect(page.locator(ACTIVE).getByRole('button', { name: TRANSLATION })).toContainText(
-      'OV',
+      'BSI',
     );
   });
 

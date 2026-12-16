@@ -138,6 +138,9 @@ const SAVED: readonly (readonly [string, Partial<UrlState>])[] = [
   ['/bible-cross-references/?t=tamirv', { translation: 'tamirv' }],
   ['/bible-cross-references/?t=tamov', { translation: 'tamov' }],
   ['/bible-cross-references/?t=orig', { translation: 'orig' }],
+  ['/bible-cross-references/?t=malov', { translation: 'malov' }],
+  ['/bible-cross-references/?t=telov', { translation: 'telov' }],
+  ['/bible-cross-references/?t=kanov', { translation: 'kanov' }],
 
   // The language in the query, which is how every link shared before the language paths
   // existed names it. These are the rows that must never change: they are in people's

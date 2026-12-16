@@ -27,14 +27,17 @@ import { expectRecord, expectString } from '../../src/core/lib/validation.ts';
 import { sha256Hex } from './lib/files.ts';
 import { MANIFEST_FILE, publicFilePath } from './lib/paths.ts';
 import { findSource, readSources } from './lib/sources.ts';
-import { HEBREW_SOURCE_IDS, TAMOV_SOURCE_IDS } from './datasets.ts';
+import { HEBREW_SOURCE_IDS, usfmSourceIds } from './datasets.ts';
 
 /**
  * The pin a translation's provenance names, where that is not the pin of the same id: a text built
  * from one file per book names its first, and the rest are pinned beside it at the same commit.
  */
 const PROVENANCE_PIN: Partial<Record<TranslationId, string | undefined>> = {
-  tamov: TAMOV_SOURCE_IDS[0],
+  tamov: usfmSourceIds('tamov')[0],
+  malov: usfmSourceIds('malov')[0],
+  telov: usfmSourceIds('telov')[0],
+  kanov: usfmSourceIds('kanov')[0],
   orig: HEBREW_SOURCE_IDS[0],
 };
 
@@ -44,7 +47,7 @@ function datasetPath(id: TranslationId): string {
 
 const parsed = new Map<TranslationId, TranslationTextFile>();
 
-/** Parsed once: six files of about 4 MB each, read by four checks apiece. */
+/** Parsed once: eight files of about 4 MB each, read by four checks apiece. */
 function load(id: TranslationId): TranslationTextFile {
   const already = parsed.get(id);
   if (already) {
