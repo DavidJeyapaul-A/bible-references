@@ -1,0 +1,797 @@
+{
+  "sources": [
+    {
+      "id": "bsb",
+      "description": "Berean Standard Bible, plain text (one verse per line)",
+      "url": "https://bereanbible.com/bsb.txt",
+      "fileName": "bsb.txt",
+      "sha256": "2ac3af1de52d4e68261cba91d85c320b7eadc6560e830d99e591767b8ff5ca96",
+      "retrievedAt": "2026-09-25",
+      "license": "Public domain",
+      "homepage": "https://berean.bible/"
+    },
+    {
+      "id": "kjv",
+      "description": "King James Version, eBible.org edition, verse-per-line text in a ZIP archive",
+      "url": "https://ebible.org/Scriptures/eng-kjv2006_vpl.zip",
+      "fileName": "eng-kjv2006_vpl.zip",
+      "sha256": "68c5f764bf1c204868c3eb72592035c0947f057b608c2149dbff765d8ddd86f6",
+      "member": "eng-kjv2006_vpl.txt",
+      "retrievedAt": "2026-10-17",
+      "license": "Public domain (United Kingdom: Crown copyright)",
+      "homepage": "https://ebible.org/Scriptures/details.php?id=eng-kjv2006"
+    },
+    {
+      "id": "tamirv",
+      "description": "Indian Revised Version (IRV) Tamil, eBible.org edition, verse-per-line text in a ZIP archive",
+      "url": "https://ebible.org/Scriptures/tam2017_vpl.zip",
+      "fileName": "tam2017_vpl.zip",
+      "sha256": "9ba60db6168cdbb25dede34c4cdd62c10d6b7e2872ff688e0588d426f93731f6",
+      "member": "tam2017_vpl.txt",
+      "retrievedAt": "2026-12-15",
+      "license": "CC BY-SA 4.0",
+      "homepage": "https://ebible.org/Scriptures/details.php?id=tamirv"
+    },
+    {
+      "id": "tamov-gen",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for GEN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/01_GENFBta.usfm",
+      "fileName": "tamov-01_GENFBta.usfm",
+      "sha256": "38814c7ce768081b4e3b1e24468d7fba4f70828e91fde0e97c202caa5e02970a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-exo",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for EXO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/02_EXOFBta.usfm",
+      "fileName": "tamov-02_EXOFBta.usfm",
+      "sha256": "18edf03bf65917640f23820a349719d2b2ad928f105cb840c50823335fc6bbc7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-lev",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for LEV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/03_LEVFBta.usfm",
+      "fileName": "tamov-03_LEVFBta.usfm",
+      "sha256": "70ffb251e4cb8d20695b2f6de2e6ee785a9ac3d73c1897ee8cadcf7bfce86a81",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-num",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for NUM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/04_NUMFBta.usfm",
+      "fileName": "tamov-04_NUMFBta.usfm",
+      "sha256": "e8fad68db95e636adb73d10e028ed88e6198087a11ce7b41b0532e3016031a70",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-deu",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for DEU",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/05_DEUFBta.usfm",
+      "fileName": "tamov-05_DEUFBta.usfm",
+      "sha256": "2371aa72299a50225a85a84a09be85875d4ad53402b354797fed9ae630234c03",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jos",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/06_JOSFBta.usfm",
+      "fileName": "tamov-06_JOSFBta.usfm",
+      "sha256": "8a3c0ba44e50e891dbccd8619a2e239d57aa27a47fba441a935767761bf2b449",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jdg",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JDG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/07_JDGFBta.usfm",
+      "fileName": "tamov-07_JDGFBta.usfm",
+      "sha256": "edb2d00aa4d91fb5e6288a253d9969143d9c226f72e5b89beaeb7f2bae389c0f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-rut",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for RUT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/08_RUTFBta.usfm",
+      "fileName": "tamov-08_RUTFBta.usfm",
+      "sha256": "f21c3ac148ef661cb3ea6fa6635a45ad0e2f6e607f7589343bb23b00e4bb19b7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1sa",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/09_1SAFBta.usfm",
+      "fileName": "tamov-09_1SAFBta.usfm",
+      "sha256": "231d3ed0374a50cd46142282140bf41e1433c56776330c9796f3c32a232a2122",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2sa",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2SA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/10_2SAFBta.usfm",
+      "fileName": "tamov-10_2SAFBta.usfm",
+      "sha256": "c4be7fab24cfa83e880d58ed17b4e263d6ce9f16b9522840547ac83cc25c068e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1ki",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/11_1KIFBta.usfm",
+      "fileName": "tamov-11_1KIFBta.usfm",
+      "sha256": "210e20a4d10af63b21832961d49e3c8e6bda6078dc943e556ba1eab20d0c30f4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2ki",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2KI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/12_2KIFBta.usfm",
+      "fileName": "tamov-12_2KIFBta.usfm",
+      "sha256": "eb9abf4075e5609f6f7cde7352eb69bcda485e14a8573b8076b57f946d49dae8",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1ch",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/13_1CHFBta.usfm",
+      "fileName": "tamov-13_1CHFBta.usfm",
+      "sha256": "a80b518dfeb23231fe4e4f8522532331501a68c99f543e9fe32a3d36176cd0cb",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2ch",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2CH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/14_2CHFBta.usfm",
+      "fileName": "tamov-14_2CHFBta.usfm",
+      "sha256": "60ec4c3ed9c1dd56f77a0d0840da681f5d90c2792656b83ef0130dfe33e4620f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-ezr",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for EZR",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/15_EZRFBta.usfm",
+      "fileName": "tamov-15_EZRFBta.usfm",
+      "sha256": "a2dd37a7ee9bbeb729d4ce4e9e84e522a025885ef47942d432abbe39a74cfc01",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-neh",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for NEH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/16_NEHFBta.usfm",
+      "fileName": "tamov-16_NEHFBta.usfm",
+      "sha256": "fd4116c8ae247c9534323d35c493563bdad0300a49eb8c469a109ced133ca884",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-est",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for EST",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/17_ESTFBta.usfm",
+      "fileName": "tamov-17_ESTFBta.usfm",
+      "sha256": "717337eaa1177b2ff720e8842b3ac5924a5cf6b3d022f85ad2735f894de18b86",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-job",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JOB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/18_JOBFBta.usfm",
+      "fileName": "tamov-18_JOBFBta.usfm",
+      "sha256": "c221fe28c00d9f33d2bf529f2aa1788e3bd3ea2a23136f82abe925c068f29730",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-psa",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for PSA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/19_PSAFBta.usfm",
+      "fileName": "tamov-19_PSAFBta.usfm",
+      "sha256": "1b032281e5928382ceba8bc71eadb8163b4ef6b7326e652fd3b312ccfd3ccd77",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-pro",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for PRO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/20_PROFBta.usfm",
+      "fileName": "tamov-20_PROFBta.usfm",
+      "sha256": "9b262e4a5c9458292bcbc060ccd7502c4ec020814464ca68d9de422720e3e75d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-ecc",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for ECC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/21_ECCFBta.usfm",
+      "fileName": "tamov-21_ECCFBta.usfm",
+      "sha256": "547d0ae4895e37892d4a2c99e333dbf9fe039566a868432034ba2f2ff742e48e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-sng",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for SNG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/22_SNGFBta.usfm",
+      "fileName": "tamov-22_SNGFBta.usfm",
+      "sha256": "83c3fa7a88468e05bb8604e9cebd2c0cc0ecab10eb3f01a7ac5e70e159f52ef5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-isa",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for ISA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/23_ISAFBta.usfm",
+      "fileName": "tamov-23_ISAFBta.usfm",
+      "sha256": "037f056b31d0a51e795b588b64e0336ba2fbbc571a89f40689b774a367d23c22",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jer",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JER",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/24_JERFBta.usfm",
+      "fileName": "tamov-24_JERFBta.usfm",
+      "sha256": "140ec63988862063669ae8b889cadf245f4ed1e9e59b6c4c1c1524ac8fe6e9fa",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-lam",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for LAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/25_LAMFBta.usfm",
+      "fileName": "tamov-25_LAMFBta.usfm",
+      "sha256": "9f23c0cc73ac47b300b2cef40ffb4745a3913bf151452af7b01c0d338f87c3d4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-ezk",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for EZK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/26_EZKFBta.usfm",
+      "fileName": "tamov-26_EZKFBta.usfm",
+      "sha256": "e5c78a5f9b453e87749032c6fac40bc0fb84c1b4a396eb2ed323ba232658ac4a",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-dan",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for DAN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/27_DANFBta.usfm",
+      "fileName": "tamov-27_DANFBta.usfm",
+      "sha256": "83cdd70f44ede491051ecef17a24bf62ca05941e1a1c94727e857b32a9e26448",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-hos",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for HOS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/28_HOSFBta.usfm",
+      "fileName": "tamov-28_HOSFBta.usfm",
+      "sha256": "b87ffc27022a0a03e3d34e721072c9e7660da142c0269c33ead35d0048844e1f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jol",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JOL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/29_JOLFBta.usfm",
+      "fileName": "tamov-29_JOLFBta.usfm",
+      "sha256": "a56a593f120704f50cbb11e827a228cde2d86815e1e810468d3e578857561430",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-amo",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for AMO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/30_AMOFBta.usfm",
+      "fileName": "tamov-30_AMOFBta.usfm",
+      "sha256": "b2ffb0fc47b0597e93a748944a9c299989ec5a3c2c6f171391fd724b9793275e",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-oba",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for OBA",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/31_OBAFBta.usfm",
+      "fileName": "tamov-31_OBAFBta.usfm",
+      "sha256": "28733cffa07568f57832ea787f7dac10fc8ed2471f00b112dea9131f2d748df5",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jon",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JON",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/32_JONFBta.usfm",
+      "fileName": "tamov-32_JONFBta.usfm",
+      "sha256": "a2b40d95a1b3ceed83a24c8168f533e4e3a2998a91f088d92400d73a280687fc",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-mic",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for MIC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/33_MICFBta.usfm",
+      "fileName": "tamov-33_MICFBta.usfm",
+      "sha256": "2f25c83842874ebdde06466e5c7cd0f414de5a0a4e9d252d2873dd73a3004bdd",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-nam",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for NAM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/34_NAMFBta.usfm",
+      "fileName": "tamov-34_NAMFBta.usfm",
+      "sha256": "5ae6434b4ea69cd54c52e147cbacf90e11886e7366bc5858f6591baf91f2493b",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-hab",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for HAB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/35_HABFBta.usfm",
+      "fileName": "tamov-35_HABFBta.usfm",
+      "sha256": "4c1170b363e890a7fcccb707dcd7ec0489f6f90672cf9780b9f3c99accd8d8c0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-zep",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for ZEP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/36_ZEPFBta.usfm",
+      "fileName": "tamov-36_ZEPFBta.usfm",
+      "sha256": "ef948bd12f01d0616c01c446f4bc595ac67e2b8c9b10bd9597d28bb8ffbc0f9d",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-hag",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for HAG",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/37_HAGFBta.usfm",
+      "fileName": "tamov-37_HAGFBta.usfm",
+      "sha256": "2602ac8f9001d016b28428f50ea4a78d051868971c207538a60d046f84c121a0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-zec",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for ZEC",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/38_ZECFBta.usfm",
+      "fileName": "tamov-38_ZECFBta.usfm",
+      "sha256": "2960144aea8e390d3cdf1ea20d4c3f0affed4c31839245ba2402af4167f12eef",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-mal",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for MAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/39_MALFBta.usfm",
+      "fileName": "tamov-39_MALFBta.usfm",
+      "sha256": "606527445f228a4ce63a98f705d9c843d6bde5d3d7a1635f70b5dc9936d5c9fb",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-mat",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for MAT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/41_MATFBta.usfm",
+      "fileName": "tamov-41_MATFBta.usfm",
+      "sha256": "7e622e7ac0d9671a2e57f94eb1f00e717ea02a1959e5f2bf51a725a75df912cc",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-mrk",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for MRK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/42_MRKFBta.usfm",
+      "fileName": "tamov-42_MRKFBta.usfm",
+      "sha256": "00e0b756b3c993e87a6eb09d5b66de10d9c8e7151b44767ad34c89fb48ea17c1",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-luk",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for LUK",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/43_LUKFBta.usfm",
+      "fileName": "tamov-43_LUKFBta.usfm",
+      "sha256": "2ffacb2fd9073bd1bebe616f2c238d528f3331ab39a4381fbd6b0b2dfc0adcf7",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jhn",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JHN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/44_JHNFBta.usfm",
+      "fileName": "tamov-44_JHNFBta.usfm",
+      "sha256": "929c62a01551072645deb033595b179df575aa79168bc02fc34da5fcb856bbae",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-act",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for ACT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/45_ACTFBta.usfm",
+      "fileName": "tamov-45_ACTFBta.usfm",
+      "sha256": "c3b1a0fd0e420c5b26b46569eac3516673c69d92380d2195dde4365b8750c153",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-rom",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for ROM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/46_ROMFBta.usfm",
+      "fileName": "tamov-46_ROMFBta.usfm",
+      "sha256": "79778d7b30c38dd0054580a35d42de9283adb53f8ca5d6598805d7cff509e305",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1co",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/47_1COFBta.usfm",
+      "fileName": "tamov-47_1COFBta.usfm",
+      "sha256": "8300f46eaebea6749e744b5c1228606e9f19ab0e09083391caa58b9ba2af72d3",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2co",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2CO",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/48_2COFBta.usfm",
+      "fileName": "tamov-48_2COFBta.usfm",
+      "sha256": "afd6b4f636d3db30f7951b1c7e0fe038027835d59743d071aeb978bf535d9db4",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-gal",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for GAL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/49_GALFBta.usfm",
+      "fileName": "tamov-49_GALFBta.usfm",
+      "sha256": "a3579aa18df3e650da59ecc2a50b5fcd88a4124cf0135ab3364815938f2df6bf",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-eph",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for EPH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/50_EPHFBta.usfm",
+      "fileName": "tamov-50_EPHFBta.usfm",
+      "sha256": "218ad1aa2dcf627ea022923a463ab8b393a0fc7b84e91eb9c78661148e9129d2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-php",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for PHP",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/51_PHPFBta.usfm",
+      "fileName": "tamov-51_PHPFBta.usfm",
+      "sha256": "6793cd9841c9b7a5d86a7ee222b20042b3bbe9ee2f1370c66d8929e4c9fa2eee",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-col",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for COL",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/52_COLFBta.usfm",
+      "fileName": "tamov-52_COLFBta.usfm",
+      "sha256": "610867011f36ac0b745a25f68633acc9611f9bac198406c5c7422fd2b81d9341",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1th",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/53_1THFBta.usfm",
+      "fileName": "tamov-53_1THFBta.usfm",
+      "sha256": "f2ef4f4561bb0b829e3b732ec511c8ba92217951ec228b43541331c39d050d5c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2th",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2TH",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/54_2THFBta.usfm",
+      "fileName": "tamov-54_2THFBta.usfm",
+      "sha256": "8c38432f8510c75958d48094822afc55e8761fa70ea3a306e14c1b55d0c5e683",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1ti",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/55_1TIFBta.usfm",
+      "fileName": "tamov-55_1TIFBta.usfm",
+      "sha256": "cac555984685c061311bb4232e9441bd6492f704f26b7282519af5a65af519b2",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2ti",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2TI",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/56_2TIFBta.usfm",
+      "fileName": "tamov-56_2TIFBta.usfm",
+      "sha256": "4a3b384abc7a16e0c2407a372506a7d034f2048e50608a9cc6f3f9d8507e03ca",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-tit",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for TIT",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/57_TITFBta.usfm",
+      "fileName": "tamov-57_TITFBta.usfm",
+      "sha256": "d5b1030340fadf26df3b306517112d3119ea9cd63462d579b2951a2dd06bb5ad",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-phm",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for PHM",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/58_PHMFBta.usfm",
+      "fileName": "tamov-58_PHMFBta.usfm",
+      "sha256": "9bbe1a14e67f60c3b8fcdb31fefd83db6d191ff96b79b0fee25499c7f2503bfc",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-heb",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for HEB",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/59_HEBFBta.usfm",
+      "fileName": "tamov-59_HEBFBta.usfm",
+      "sha256": "a9f697de9c0cbebca2f84ee9da5fa8c7cfd2ce08d90b12a9f350a6d29b7e73a9",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jas",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JAS",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/60_JASFBta.usfm",
+      "fileName": "tamov-60_JASFBta.usfm",
+      "sha256": "46e81d191e4e9478539fffe7697794497e89e6c3eb4aa63ff5b30aa167d7e6a0",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1pe",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/61_1PEFBta.usfm",
+      "fileName": "tamov-61_1PEFBta.usfm",
+      "sha256": "c3c3e51259efd35904e289d02eea04ab99ed818117a453510805be82195a5807",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2pe",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2PE",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/62_2PEFBta.usfm",
+      "fileName": "tamov-62_2PEFBta.usfm",
+      "sha256": "19a1f417a295450d4d717c4025725ef13784581d4ca8f43450d7ee4f46d36a5c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-1jn",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 1JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/63_1JNFBta.usfm",
+      "fileName": "tamov-63_1JNFBta.usfm",
+      "sha256": "6ff1f579a830fa45192e1b986c30f65c971af34c3fd23f6d969227f84f007e04",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-2jn",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 2JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/64_2JNFBta.usfm",
+      "fileName": "tamov-64_2JNFBta.usfm",
+      "sha256": "2dc7662ee29b00c3767ef8f0d9183d0dd47e12a8d672c134bad1b93a51712534",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-3jn",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for 3JN",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/65_3JNFBta.usfm",
+      "fileName": "tamov-65_3JNFBta.usfm",
+      "sha256": "46f60c9ab8e0ef0ebf01c3df2c43348da3974d20a81c9ee680f868ace4c379d6",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-jud",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for JUD",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/66_JUDFBta.usfm",
+      "fileName": "tamov-66_JUDFBta.usfm",
+      "sha256": "1f26f53ed9074a0a47203a0d89335335c9d88749661a183f912b26d4bff47b0c",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "tamov-rev",
+      "description": "Tamil Bible Old Version (BSI 1957), digitised by TFBF: USFM for REV",
+      "url": "https://raw.githubusercontent.com/tfbf/Bible-Tamil-Sathiyavedam-1957/23abdb4445e54ddc857d5651931292a70baed72a/usfm/67_REVFBta.usfm",
+      "fileName": "tamov-67_REVFBta.usfm",
+      "sha256": "665a2a84f103c54ee6ec9d7c2a415bf92832d604c882a7b6d639ab70ac55672f",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain (India: as stated by the digitisers, TFBF)",
+      "homepage": "https://github.com/tfbf/Bible-Tamil-Sathiyavedam-1957"
+    },
+    {
+      "id": "grctr",
+      "description": "Greek New Testament, Textus Receptus, eBible.org edition, verse-per-line text in a ZIP archive",
+      "url": "https://ebible.org/Scriptures/grctr_vpl.zip",
+      "fileName": "grctr_vpl.zip",
+      "sha256": "4a05815e70a15eeb01a06efda332a2e867a3aa23e934ec8cf61c34f05fd2c0f0",
+      "member": "grctr_vpl.txt",
+      "retrievedAt": "2026-12-16",
+      "license": "Public domain",
+      "homepage": "https://ebible.org/Scriptures/details.php?id=grctr"
+    },
+    {
+      "id": "openbible",
+      "description": "OpenBible.info cross-references (TSV in a ZIP archive)",
+      "url": "https://a.openbible.info/data/cross-references.zip",
+      "fileName": "openbible-cross-references.zip",
+      "sha256": "83e9db0a08054ed99848531512729f0190dbbac85416f408f2362b5dc36d421d",
+      "retrievedAt": "2026-09-25",
+      "license": "CC BY 4.0",
+      "homepage": "https://www.openbible.info/labs/cross-references/"
+    },
+    {
+      "id": "stepbible-tagnt-mat-jhn",
+      "description": "Translators Amalgamated Greek NT (Matthew-John), word-per-line with Strongs",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT+NT/TAGNT%20Mat-Jhn%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt",
+      "fileName": "stepbible-tagnt-mat-jhn.txt",
+      "sha256": "d4c0c820fdf9f2b450c9f96ce6103d6875028affd2e44094d753f1329ca1fd85",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tagnt-act-rev",
+      "description": "Translators Amalgamated Greek NT (Acts-Revelation), word-per-line with Strongs",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT+NT/TAGNT%20Act-Rev%20-%20Translators%20Amalgamated%20Greek%20NT%20-%20STEPBible.org%20CC-BY.txt",
+      "fileName": "stepbible-tagnt-act-rev.txt",
+      "sha256": "122040eeeaeba50d6abbf67b39cacaff687211bda69b080e5d53927c830d9968",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tahot-gen-deu",
+      "description": "Translators Amalgamated Hebrew OT (Genesis-Deuteronomy), word-per-line with Strongs",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT+NT/TAHOT%20Gen-Deu%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "fileName": "stepbible-tahot-gen-deu.txt",
+      "sha256": "7763ef367bb0e6e1c1a95fb9b652e1d611b2481827611433e82abbf229216d70",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tahot-jos-est",
+      "description": "Translators Amalgamated Hebrew OT (Joshua-Esther), word-per-line with Strongs",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT+NT/TAHOT%20Jos-Est%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "fileName": "stepbible-tahot-jos-est.txt",
+      "sha256": "b79add01a8c95673e31ec3ab8ad86183d2312cd96421ddf21f3d1f74377526a7",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tahot-job-sng",
+      "description": "Translators Amalgamated Hebrew OT (Job-Song of Songs), word-per-line with Strongs",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT+NT/TAHOT%20Job-Sng%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "fileName": "stepbible-tahot-job-sng.txt",
+      "sha256": "e0416880bb78f46715bb17ce526b623c3051da0ef83f7bf83beaad350e6272e8",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tahot-isa-mal",
+      "description": "Translators Amalgamated Hebrew OT (Isaiah-Malachi), word-per-line with Strongs",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Translators%20Amalgamated%20OT+NT/TAHOT%20Isa-Mal%20-%20Translators%20Amalgamated%20Hebrew%20OT%20-%20STEPBible.org%20CC%20BY.txt",
+      "fileName": "stepbible-tahot-isa-mal.txt",
+      "sha256": "d5a609f5a4b9f7757a2615e55877b07f9f6931a8afccef012c0b4bf662caf540",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tbesg",
+      "description": "Translators Brief lexicon of Extended Strongs for Greek (dictionary forms and glosses)",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESG%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Greek%20-%20STEPBible.org%20CC%20BY.txt",
+      "fileName": "stepbible-tbesg.txt",
+      "sha256": "734a5b64a1152f67604bf09d32f15c0ba537151961752fcf168087b41b4d93ea",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    },
+    {
+      "id": "stepbible-tbesh",
+      "description": "Translators Brief lexicon of Extended Strongs for Hebrew (dictionary forms and glosses)",
+      "url": "https://raw.githubusercontent.com/STEPBible/STEPBible-Data/5de0a47f35f0fc13dfe1430d104e5db8a4285f9c/Lexicons/TBESH%20-%20Translators%20Brief%20lexicon%20of%20Extended%20Strongs%20for%20Hebrew%20-%20STEPBible.org%20CC%20BY.txt",
+      "fileName": "stepbible-tbesh.txt",
+      "sha256": "848eef2ac16753a43694897dbb9e8f266725e7cc9da4809f367ee5b990f05dbb",
+      "retrievedAt": "2026-12-16",
+      "license": "CC BY 4.0",
+      "homepage": "https://github.com/STEPBible/STEPBible-Data"
+    }
+  ]
+}

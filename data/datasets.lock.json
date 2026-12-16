@@ -1,0 +1,74 @@
+{
+  "data/cross-references/openbible.json": {
+    "sha256": "0131880bb30d6d902080e9c3c4a78352b845c57fa360bf7c1e979e463967fb68",
+    "bytes": 4919573,
+    "shape": {
+      "links": 344799,
+      "sourceRows": 344799
+    }
+  },
+  "data/translations/bsb.json": {
+    "sha256": "2deab61ecfdf859578e2026dfd3133fe5156e7ef092aec1d40e9ac444825fd5a",
+    "bytes": 3946378,
+    "shape": {
+      "characters": 3812012,
+      "digits": 499,
+      "empty": 16,
+      "supplied": 0,
+      "verses": 31102
+    }
+  },
+  "data/translations/kjv.json": {
+    "sha256": "23046fa73190698708f6f8b9aaaaa8a3de6e97245d66ac9df72e5902161d9527",
+    "bytes": 4253974,
+    "shape": {
+      "characters": 4155835,
+      "digits": 0,
+      "empty": 0,
+      "supplied": 14241,
+      "verses": 31102
+    }
+  },
+  "data/translations/orig.json": {
+    "sha256": "8149e9bad11ef7562680439d4f7e2d6f5d143d8caf32dd1ecd2dce4adbe8da82",
+    "bytes": 7140234,
+    "shape": {
+      "characters": 3656310,
+      "digits": 0,
+      "empty": 0,
+      "supplied": 0,
+      "verses": 31102
+    }
+  },
+  "data/translations/tamirv.json": {
+    "sha256": "ed7e321ab30fb5a18b74e91072ad08a9fbefb220d05e0528cb9a22e3963e69af",
+    "bytes": 12577109,
+    "shape": {
+      "characters": 4496594,
+      "digits": 482,
+      "empty": 0,
+      "supplied": 0,
+      "verses": 31102
+    }
+  },
+  "data/translations/tamov.json": {
+    "sha256": "b88f244649311f367f23aecfd67465c9d1ca971ba3b2619cd17e89ab63aece5a",
+    "bytes": 12514281,
+    "shape": {
+      "characters": 4463522,
+      "digits": 0,
+      "empty": 0,
+      "supplied": 0,
+      "verses": 31102
+    }
+  },
+  "data/words/stepbible.json": {
+    "sha256": "a95c19898d1d23fec25af46c377ef39aeaa9e5f57c37eec0d29e8d8bff43c91b",
+    "bytes": 1585658,
+    "shape": {
+      "maxVerses": 100,
+      "verseEntries": 124791,
+      "words": 16384
+    }
+  }
+}
